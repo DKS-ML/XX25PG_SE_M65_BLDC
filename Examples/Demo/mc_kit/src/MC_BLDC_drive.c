@@ -261,6 +261,8 @@ MC_FuncRetVal_t dev_driveStartUpInit(void)
 	
 	MC_Attr.MT_Speed.DutyCycle_Start = 0;
 	
+	MC_Attr.COMM_t.Com_Cnt = 0;
+	
   // Set the correct Step table
   if (MC_Attr.pBLDC_Struct->pBLDC_Var->hTarget_rotor_speed > 0)
   {
@@ -830,7 +832,7 @@ void ComHandler(void)
     } else
     {
        //load fail safe commutation time in case zero cross not detected (2 zero crossing time)
-      temp_time = MC_Attr.ZC_Attr.Previous_Zero_Cross_Time << 1;
+      temp_time = MC_Attr.ZC_Attr.Average_Zero_Cross_Time << 1;
 			MC_Attr.COMM_t.hTim_Th = MC_Attr.COMM_t.hTim_Cnt + temp_time;
     }
 		
@@ -857,11 +859,14 @@ void ComHandler(void)
 		
     if( MC_Attr.ZC_Attr.Zero_Cross_Count != MC_Attr.ZC_Attr.Last_Zero_Cross_Count )
     {
+			if(++MC_Attr.ZC_Attr.Zero_Cross_Index > 7)MC_Attr.ZC_Attr.Zero_Cross_Index = 0;
+			MC_Attr.ZC_Attr.Zero_Cross_Time_old[MC_Attr.ZC_Attr.Zero_Cross_Index] = MC_Attr.ZC_Attr.Zero_Cross_Time; //增强抗扰动
+			
       if( (MC_Attr.MTC_Status & MC_StepMode) != MC_StepMode )
       {
         if( MC_Attr.Current_BEMF == BEMF_LEVEL_FALLING )
         {
-          MC_Attr.COMM_t.Commutation_Time = (MC_Attr.ZC_Attr.Previous_Zero_Cross_Time * ADC_Attr.BEMF_t.BEMF_FactorOfFalling) >> 8;
+          MC_Attr.COMM_t.Commutation_Time = (MC_Attr.ZC_Attr.Average_Zero_Cross_Time * ADC_Attr.BEMF_t.BEMF_FactorOfFalling) >> 8;
         } else
         {
 					if( MC_Attr.ZC_Attr.Zero_Cross_Count >= MINIMUM_CONSECTIVE_ZERO_CROSS_RUNNING )
@@ -869,7 +874,7 @@ void ComHandler(void)
 						MC_Attr.Motor_Stall_Count = 0;
 					}
           
-          MC_Attr.COMM_t.Commutation_Time = (MC_Attr.ZC_Attr.Previous_Zero_Cross_Time * ADC_Attr.BEMF_t.BEMF_FactorOfRising) >> 8;
+          MC_Attr.COMM_t.Commutation_Time = (MC_Attr.ZC_Attr.Average_Zero_Cross_Time * ADC_Attr.BEMF_t.BEMF_FactorOfRising) >> 8;
         }
         
         if( MC_Attr.ZC_Attr.Zero_Sample_Count == 1 )
@@ -879,6 +884,16 @@ void ComHandler(void)
 
         MC_Attr.COMM_t.hTim_Th = MC_Attr.COMM_t.Commutation_Time;
 				
+				temp_time = 0;
+				for(u8 i=0;i<=7;i++) {
+					temp_time += MC_Attr.ZC_Attr.Zero_Cross_Time_old[i];
+				}
+				MC_Attr.ZC_Attr.Average_Zero_Cross_Time = temp_time >>3;
+				
+				//处理启动时严重失步,原系统过零识别正常,无法退出异常的问题
+				if((MC_Attr.COMM_t.Com_Cnt < 200)&&(MC_Attr.ZC_Attr.Average_Zero_Cross_Time < 10)) {
+					MC_Attr.MTC_Status |= MC_MotorStalled;
+				}
       }
       else 
       {
@@ -892,10 +907,11 @@ void ComHandler(void)
 				
 				MC_Attr.COMM_t.Commutation_Time = MC_Attr.ZC_Attr.Average_Zero_Cross_Time;
 				MC_Attr.COMM_t.hTim_Th = MC_Attr.COMM_t.Commutation_Time >> 2;
+				
+				MC_Attr.ZC_Attr.Average_Zero_Cross_Time = (MC_Attr.ZC_Attr.Previous_Zero_Cross_Time + MC_Attr.ZC_Attr.Zero_Cross_Time) >> 1;
       }
-      
-      MC_Attr.ZC_Attr.Average_Zero_Cross_Time = (MC_Attr.ZC_Attr.Previous_Zero_Cross_Time + MC_Attr.ZC_Attr.Zero_Cross_Time) >> 1;
-      MC_Attr.ZC_Attr.Previous_Zero_Cross_Time = MC_Attr.ZC_Attr.Zero_Cross_Time;
+			
+			MC_Attr.ZC_Attr.Previous_Zero_Cross_Time = MC_Attr.ZC_Attr.Zero_Cross_Time;
       Set_Phase_State(PHASE_COMM);
     }
     else 
@@ -909,13 +925,13 @@ void ComHandler(void)
 					if( MC_Attr.Motor_Stall_Count < MOTOR_STALL_THRESHOLD )
 					{
 						MC_Attr.Motor_Stall_Count++;
-						MC_Attr.ZC_Attr.Previous_Zero_Cross_Time = RAMP_TABLE[63];//增强抗干扰,错误过零的补偿
 					} else
 					{
 						MC_Attr.MTC_Status |= MC_MotorStalled;
 					}
 				}
 			}
+			MC_Attr.ZC_Attr.Previous_Zero_Cross_Time = RAMP_TABLE[63]; //增强扰动恢复
 			
 			Commutate_Motor();
 			MC_Attr.ZC_Attr.Zero_Cross_Count = 0;
@@ -936,6 +952,7 @@ void ComHandler(void)
 #ifdef SENSORLESS
 void Commutate_Motor(void)
 {
+	if(MC_Attr.COMM_t.Com_Cnt < 0xFFFFFFFF)MC_Attr.COMM_t.Com_Cnt++;
 	// Restore Values
   //commutate the motor
 	EPWM->LOCK = EPWM_LOCK_P1B_WRITE_KEY;	

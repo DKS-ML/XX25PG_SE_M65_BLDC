@@ -6,16 +6,14 @@
 
 // Constant parameters
 #define MOTOR_POLE_PAIRS					1
-#define UNIT_SPEED_RPM						(21)
-#define MAX_SPEED_RPM							(2100) //2100 30k
-#define MIN_SPEED_RPM							(420) //420 30k
-#define HEAT_SPEED_RPM						(420) //420 30k
-#define START_SPEED_RPM						(420) //420 30k
+#define UNIT_SPEED_RPM						(20)
+#define MAX_SPEED_RPM							(2000) //2100 30k
+#define MIN_SPEED_RPM							(100) //420 30k
+#define HEAT_SPEED_RPM						(400) //420 30k
+#define RISE_SPEED_RPM						(600)
+#define START_SPEED_RPM						(400) //420 30k
 
-#define DETA_SPEED_RPM						50
-
-#define MT_START_TIMES						500
-#define MT_STOP_TIMES							500
+#define DETA_SPEED_RPM						2
 
 #endif
 

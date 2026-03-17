@@ -27,9 +27,9 @@ void Init_TIM1(void)
 	*/
 	CGC_PER11PeriphClockCmd(CGC_PER11Periph_EPWM,ENABLE);	/*开启EPWM时钟*/
 	
-	EPWM_ConfigChannelClk( EPWM0, EPWM_CLK_DIV_1);			/*设置EPWM0时钟为APB时钟的1分频*/
-	EPWM_ConfigChannelClk( EPWM2, EPWM_CLK_DIV_1);			/*设置EPWM2时钟为APB时钟的1分频*/
-	EPWM_ConfigChannelClk( EPWM4, EPWM_CLK_DIV_1);			/*设置EPWM4时钟为APB时钟的1分频*/
+	EPWM_ConfigChannelClk( EPWM0, MC_CLK_DIV);			/*设置EPWM0时钟为APB时钟的1分频*/
+	EPWM_ConfigChannelClk( EPWM2, MC_CLK_DIV);			/*设置EPWM2时钟为APB时钟的1分频*/
+	EPWM_ConfigChannelClk( EPWM4, MC_CLK_DIV);			/*设置EPWM4时钟为APB时钟的1分频*/
 
 	EPWM_ConfigChannelPeriod(EPWM0,  hArrPwmVal);					/*EPWM0通道的周期 = 3200/Fepwm = 50us*/
 	EPWM_ConfigChannelPeriod(EPWM2,  hArrPwmVal);					/*EPWM2通道的周期 = 3200/Fepwm = 50us*/
@@ -118,7 +118,7 @@ void EPWM_IRQHandler(void)
 	{
 		EPWM_ClearZeroIntFlag(EPWM0);
 		
-		MC_Attr.COMM_t.hTim_Cnt++;
+		MC_Attr.COMM_t.hTim_Cnt++;//该驱动库的缺点,电机转速过高时,hTim_Cnt表示的过零换相时间分辨率过低。
 	
 		// Check for match
 		if (MC_Attr.COMM_t.hTim_Cnt >= MC_Attr.COMM_t.hTim_Th)

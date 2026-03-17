@@ -32,11 +32,11 @@
 #define SPEED_PID_SAMPLING_TIME     1 // (unit ms)
 
 // Startup params
-#define ALIGN_DUTY_CYCLE						10  // for sensorless mode
+#define ALIGN_DUTY_CYCLE						13  // for sensorless mode
 #define ALIGN_DURATION							300	// 300ms
 #define ALIGN_SLOPE									4 	// 4ms
 
-#define RAMP_DUTY_CYCLE_START				20  // for sensorless mode
+#define RAMP_DUTY_CYCLE_START				25  // for sensorless mode
 
 #define FORCED_STATUP_STEPS					2   // Number of forced step without Z sampling
 #define STARTUP_CURRENT_LIMITATION	1800// (unit mA)
@@ -59,12 +59,12 @@
 #define BEMF_LEVEL_FALLING_THRESHOLD_V	        	0.005    // (unit V)
 #define BEMF_SAMPLE_COUNT                   2 // Z Filter for sensorless mode
 
-#define ADC_SAMPLE_TIMEOUT                  10 // Update of ADC sampled variables 10ms
+#define ADC_SAMPLE_TIMEOUT                  1 // Update of ADC sampled variables 10ms
 
 
-//#define ACTIVE_BRAKE                      // Uncomment if used
-#define BRAKE_DURATION                      250 // (unit ms)
-#define BRAKE_DUTY                          5 // (unit %)
+//#define ACTIVE_BRAKE                      	// Uncomment if used
+#define BRAKE_DURATION                      350 // (unit ms)
+#define BRAKE_DUTY                          1 // (unit %)
 
 #define RISE_FALL_DELAY_LINK // Comment to unlink rise and falling delays
 

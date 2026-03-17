@@ -117,7 +117,7 @@
 #define SAMPLING_POINT_DURING_TON_CNT			(u16)(((u32)SAMPLING_POINT_DURING_TON  * MC_FREQ_MHZ)/1000) // cnt after ARR
 
 #define MINIMUM_CONSECTIVE_ZERO_CROSS_STARTUP			24
-#define MINIMUM_CONSECTIVE_ZERO_CROSS_RUNNING			6
+#define MINIMUM_CONSECTIVE_ZERO_CROSS_RUNNING			12
 
 #define MINIMUM_CONSECTIVE_KNEE_CROSS			30
 
@@ -242,7 +242,9 @@ typedef struct
 
 typedef struct
 {
+	u8  Zero_Cross_Index;
 	u16 Zero_Cross_Time;
+	u16 Zero_Cross_Time_old[8];
 	u16 Previous_Zero_Cross_Time;
 	u16 Average_Zero_Cross_Time;
 
@@ -276,6 +278,8 @@ typedef struct
 	u16 LastSwitchedCom;
 	
 	u16 hTim_Cnt,hTim_Th;
+	
+	u32 Com_Cnt;
 	
 } COMM_Struct_t;
 

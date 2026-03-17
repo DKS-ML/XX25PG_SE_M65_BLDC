@@ -8,6 +8,7 @@
 #define BKIN												0
 
 #define MC_FREQ_MHZ									64
+#define MC_CLK_DIV									EPWM_CLK_DIV_1
 #define MC_PWM_CCVAL								((MC_FREQ_MHZ*1000000)/PWM_FREQUENCY -1)
 
 // Check configuartion

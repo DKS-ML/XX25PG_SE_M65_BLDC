@@ -522,12 +522,12 @@ void GetUserAsyncAdc(void)//10ms
     }
   }
 	
-	if(Acce_Attr.SpeedStartStop < (UserSetSpeed>>1))
+	if(Acce_Attr.SpeedStartStop < (UserSetSpeed>>2))
   {
     Acce_Attr.SpeedStartStop += (UserSetSpeed>>7);
   } else if(Acce_Attr.SpeedStartStop < UserSetSpeed)
   {
-    Acce_Attr.SpeedStartStop += (UserSetSpeed>>6);
+    Acce_Attr.SpeedStartStop += (UserSetSpeed>>4);
   } else
   {
     if(UserSetSpeed == 0)
@@ -548,12 +548,18 @@ void GetUserAsyncAdc(void)//10ms
   
   if(Acce_Attr.SpeedShift < Acce_Attr.SpeedStartStop)
   {
-    Acce_Attr.SpeedShift += DETA_SPEED_RPM;
+		if(Acce_Attr.SpeedShift < RISE_SPEED_RPM) {
+			Acce_Attr.SpeedShift += 1;
+		} else {
+			Acce_Attr.SpeedShift += DETA_SPEED_RPM;
+		}
+		
   } else
   {
-    if(Acce_Attr.SpeedStartStop == 0)Acce_Attr.SpeedShift = 0;
-    else if(Acce_Attr.SpeedShift > (Acce_Attr.SpeedStartStop+DETA_SPEED_RPM))
-					Acce_Attr.SpeedShift -= DETA_SPEED_RPM;
+    if(Acce_Attr.SpeedStartStop == 0)
+			Acce_Attr.SpeedShift = 0;
+    else if(Acce_Attr.SpeedShift > Acce_Attr.SpeedStartStop + DETA_SPEED_RPM)
+			Acce_Attr.SpeedShift -= DETA_SPEED_RPM;
   }
   
   TargetSpeed = Acce_Attr.SpeedShift;
@@ -572,13 +578,14 @@ bool GetStepTime(void)
 
 //	MC_Attr.MT_Speed.counter_val = tmr_counter_value_get(TMR1);
   cur_time = MC_Attr.COMM_t.hTim_Cnt;
-	if(cur_time < MC_Attr.ZC_Attr.Previous_Zero_Cross_Time >> 2) return false;
+	
+	if(cur_time < MC_Attr.ZC_Attr.Average_Zero_Cross_Time >> 2) return false;
 	
 	MC_Attr.COMM_t.hTim_Th -= MC_Attr.COMM_t.hTim_Cnt;
   // Reset counter
   MC_Attr.COMM_t.hTim_Cnt = 0;
 
-  MC_Attr.ZC_Attr.Zero_Cross_Time = cur_time;
+	MC_Attr.ZC_Attr.Zero_Cross_Time = cur_time;
   MC_Attr.ZC_Attr.Zero_Cross_Count++;
 	
 	return true;
