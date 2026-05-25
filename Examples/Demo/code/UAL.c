@@ -68,6 +68,23 @@ void ReadSysPara(void)
 	}
 }
 
+double ADCTempSensor_Judge(int16_t AdcVal)
+{
+	double RtValue=0;
+	RtValue = (double)AdcVal * 4.2 / 4096;
+	RtValue = RtValue * 4096/3;
+	return(RtValue);
+}
+
+int16_t adc_get_temperature(float dat)
+{
+	int16_t temp;   /* temperature value */
+
+	temp = (int16_t)(TSN->TSN25 - dat) * 100 / (TSN->TSN25 - TSN->TSN85) + 25; /* 12bit dat */
+
+	return (temp);
+}
+
 void UAL_StateExec(void)
 {
 	static uint32_t Timer,Timer_temp,Timer_chg,Timer_cap,Timer_Over,Timer_lock,Timer_wheel;
@@ -89,7 +106,7 @@ void UAL_StateExec(void)
 				case P_Click:
 				case P_Press_C:
 //					pwm_val = MT_PWM_TABLE[0];
-					pwm_val = 70;
+					pwm_val = 100;
 					break;
 				
 				case P_Click_R:

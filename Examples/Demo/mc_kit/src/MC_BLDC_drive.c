@@ -679,7 +679,11 @@ void StartMotor( void )
   //load commutation time into timer
   MC_Attr.COMM_t.hTim_Th = MC_Attr.COMM_t.Commutation_Time;
 	
-  data = (u32)RAMP_DUTY_CYCLE_START * hArrPwmVal /100;
+	if(MC_GetBusVoltage() < 8000) {
+		data = (u32)25 * hArrPwmVal /100;
+	} else {
+		data = (u32)RAMP_DUTY_CYCLE_START * hArrPwmVal /100;
+	}
  
   // Set Startup Duty
 	Set_Duty(data);
@@ -715,6 +719,7 @@ void MC_Drive(void)
     #endif
     s16 hTargetSpeed;
     u16 hMeasuredSpeed;
+		u16 hMeasuredCurrent;
     
     vtimer_ConfigTimer(VTIM_BLDC_CONTROL, MC_Attr.pMotorConst->bSpeed_PID_sampling_time, (void*)&MC_Drive);
 
@@ -731,6 +736,7 @@ void MC_Drive(void)
 		
     hMeasuredSpeed = (u16)(((u32)MC_Attr.MT_Speed.bHztoRPM * hSpeed_01HZ)/10);
     hTargetSpeed = MC_Attr.pMotorVar->hTarget_rotor_speed;
+		hMeasuredCurrent = MC_Attr.pMotorVar->hCurrent_measured;
 		
     if (hTargetSpeed < 0)
     {
@@ -750,18 +756,18 @@ void MC_Drive(void)
         MC_GetDelayCoef(hMeasuredSpeed);
       }
 
-			#if  1
-			//开环
-			outPid = hTargetSpeed;
+			#if  0
+				//开环
+				outPid = hTargetSpeed;
 			#else
-			//闭环
-			if(MC_Attr.MT_Speed.DutyCycle_Start)
-			{
-				MC_Attr.pMotorConst->pPID_Speed->pPID_Var->wIntegral = MC_Attr.MT_Speed.DutyCycle_Start * MC_Attr.pMotorConst->pPID_Speed->pPID_Const->hKi_Divisor;
-				MC_Attr.MT_Speed.DutyCycle_Start = 0;
-			}
-			
-			outPid = PID_REG(hTargetSpeed, hMeasuredSpeed, MC_Attr.pMotorConst->pPID_Speed);
+				//闭环
+				#if 0
+				outPid = PID_REG(hTargetSpeed, hMeasuredSpeed, MC_Attr.pMotorConst->pPID_Speed);
+				#else
+				outPid = PID_REG(hTargetSpeed, hMeasuredCurrent, MC_Attr.pMotorConst->pPID_Speed);
+				if(outPid < MC_Attr.MT_Speed.DutyCycle_Start)
+					outPid = MC_Attr.MT_Speed.DutyCycle_Start;
+				#endif
 			#endif
 			
     }

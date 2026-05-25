@@ -15,17 +15,17 @@
 #define PHASE_B_BEMF_ADC_CHAN           ACMP_POSSEL_P0
 #define PHASE_C_BEMF_ADC_CHAN           ACMP_POSSEL_P1
 
-#define ADC_CURRENT_CHANNEL             ADC_CH_2_MSK	// Current Feedback channel
-#define ADC_USER_SYNC_CHANNEL	        	ADC_CH_2_MSK	// Sync User channel
+#define ADC_CURRENT_CHANNEL             ADC_CH_10_MSK	// Current Feedback channel
+#define ADC_USER_SYNC_CHANNEL	        	ADC_CH_10_MSK	// Sync User channel
 
 // ADC_BUS_CHANNEL		
-#define ADC_BUS_CHANNEL									ADC_CH_12_MSK	// BUS Voltage channel
+#define ADC_BUS_CHANNEL									ADC_CH_15_MSK	// BUS Voltage channel
 
 // ADC_TEMP_CHANNEL		
-#define ADC_TEMP_CHANNEL								ADC_CH_9_MSK	// Heatsink temperature sensor channel
+#define ADC_TEMP_CHANNEL								ADC_CH_22_MSK	// Heatsink temperature sensor channel
 
 #define ADC_NEUTRAL_POINT_CHANNEL       ADC_CH_9_MSK	// Neutral point channel
-#define ADC_USER_ASYNC_CHANNEL          ADC_CH_2_MSK	// User Async
+#define ADC_USER_ASYNC_CHANNEL          ADC_CH_10_MSK	// User Async
 
 // Low side GPIO Control settings
 #define LS_A_PORT                       GPIOB

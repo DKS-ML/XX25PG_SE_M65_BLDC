@@ -32,13 +32,13 @@
 #define SPEED_PID_SAMPLING_TIME     1 // (unit ms)
 
 // Startup params
-#define ALIGN_DUTY_CYCLE						13  // for sensorless mode
-#define ALIGN_DURATION							300	// 300ms
+#define ALIGN_DUTY_CYCLE						15  // for sensorless mode
+#define ALIGN_DURATION							400	// 300ms
 #define ALIGN_SLOPE									4 	// 4ms
 
-#define RAMP_DUTY_CYCLE_START				25  // for sensorless mode
+#define RAMP_DUTY_CYCLE_START				15  // for sensorless mode
 
-#define FORCED_STATUP_STEPS					2   // Number of forced step without Z sampling
+#define FORCED_STATUP_STEPS					5   // Number of forced step without Z sampling
 #define STARTUP_CURRENT_LIMITATION	1800// (unit mA)
 #define MIN_SPEED_01HZ							100 // 100 unit 0.1 Hz
 
@@ -85,8 +85,8 @@
 
 //Fmax  
 #define Freq_Max         ((u16)4500)       
-#define Rising_Fmax      20  // Frequency max coefficient settings
-#define Falling_Fmax     20
+#define Rising_Fmax      10  // Frequency max coefficient settings
+#define Falling_Fmax     10
 
 ////////////////////////////////////////////////////////////////////////////////
 
@@ -102,8 +102,8 @@
 
 //Real time speed PID Parameters
 #if (CURRENT_CONTROL_MODE == VOLTAGE_MODE)
-#define SPEED_KP			    30 // (unit none) // Voltage Mode
-#define SPEED_KI			    10 // (unit none) // Voltage Mode	
+#define SPEED_KP			    50 // (unit none) // Voltage Mode
+#define SPEED_KI			    15 // (unit none) // Voltage Mode	
 #endif
 #define SPEED_KD					0 // (unit none)
 

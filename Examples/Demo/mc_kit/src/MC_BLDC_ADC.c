@@ -83,7 +83,7 @@ void SPI_Master_Mode(void)
 
 void BSP_Config(void)
 {
-//	CGC->RSTM = 1;
+	CGC->RSTM = 1;
 	
 	/*
 	P26-KEY_ON 设置为上拉输入模式
@@ -239,6 +239,41 @@ void ACMP_IRQHandler(void)
 	}		
 }
 
+void PGA_PGA0_Config(void)
+{
+	/*
+	(1)设置PGA 时钟
+	*/
+	CGC_PER13PeriphClockCmd(CGC_PER13Periph_PGA0EN,ENABLE);	
+	/*
+	(2)设置PGA 参考电压
+	*/	
+	PGA_VrefCtrl(PGA0x,VrefHalf);
+	/*
+	(3)设置PGA 输出
+	*/		
+	PGA_EnableOutput(PGA0x);
+	
+	/*
+	(4)设置PGA 增益
+	*/	
+	PGA_ConfigGain(PGA0x,PGA_GAIN_15);		
+	/*
+	(5)设置PGA输出电阻选择
+	*/	
+	PGA0_ConfigResistorPAD(PGA_R_10K);
+	/*
+	(6)设置PGA模式
+	*/	
+	PGA_ModeSet(PGA0x,PgaDiffer);
+
+	/*
+	(7)开启PGA
+	*/
+	PGA_Start(PGA0x);
+
+}
+
 void PGA_PGA1_Config(void)
 {
 	/*
@@ -284,10 +319,10 @@ void PGA_PGA1_Config(void)
 void ADC1_Config(void)
 {
 	/*
-	(1)设置ADC1时钟
+	(0)设置ADC1时钟
 	*/
 	CGC_PER13PeriphClockCmd(CGC_PER13Periph_ADCEN,ENABLE);
-
+	
 	ADC_ConfigRunMode(ADC_MODE_HIGH,ADC_CONVERT_CONTINUOUS,ADC_CLK_DIV_4,10);	/*连续模式+高速模式+4分频+10.5 ADCClk采样保持时间*/
 	
 	ADC_ConfigChannelSwitchMode(ADC_SWITCH_HARDWARE);	/*硬件自动切换*/
@@ -297,14 +332,19 @@ void ADC1_Config(void)
 	ADC_ConfigVREF(ADC_VREFP_AVREFP);		/*设置参考源为ADCLDO输出*/
 
 	/*
+	(1)配置ACMP IO口
+	*/
+	GPIO_Init(PORT2,PIN5,ANALOG_INPUT);	
+	GPIO_Init(PORT0,PIN2,ANALOG_INPUT);	
+	
+	/*
 	(2)设置ADC1通道使能
 	*/	
 	ADC_EnableScanChannel(ADC_BUS_CHANNEL);						/*触发的通道选择AN17 */	
 	ADC_EnableScanChannel(ADC_CURRENT_CHANNEL);
-	ADC_EnableScanChannel(ADC_TEMP_CHANNEL);
 	//ADC_EnableScanChannel(ADC_NEUTRAL_POINT_CHANNEL);
-	//ADC_EnableScanChannel(ADC_CH_22_MSK);
-	//ADC_SelAN22Source(ADC_AN22_SEL_TS);
+	ADC_EnableScanChannel(ADC_TEMP_CHANNEL);	/*选择AN22*/			
+	ADC_SelAN22Source(ADC_AN22_SEL_TS);
 	
 	/*
 	(4)设置ADC1中断
@@ -356,7 +396,7 @@ void Init_ADC( void )
 	
 	ADCLDO_Init();
 	
-	PGA_PGA1_Config();
+	PGA_PGA0_Config();
 	
 	ADC1_Config();
 }
@@ -370,9 +410,9 @@ void ADC_AppManager( void )
 	{	
 		ADC_Go();
 	}
-//	GetCurrent();
+	GetCurrent();
 	//GetUserSyncAdc();
-//	GetBusVoltage();
+	GetBusVoltage();
 //	GetTemperature();
 	//GetNeutralPoint();
 	GetUserAsyncAdc();
@@ -384,7 +424,7 @@ void GetCurrent(void)//10ms
   u16 data;
   static u32 LastVal_16 = 0;
   
-	ADC_Attr.ADC_Buffer[ ADC_IndexOfCurrent ] = ADC_GetResult(ADC_CH_2);
+	ADC_Attr.ADC_Buffer[ ADC_IndexOfCurrent ] = ADC_GetResult(ADC_CH_10);
   data = ADC_Attr.ADC_Buffer[ADC_IndexOfCurrent];
 	
 	LastVal_16 = (LastVal_16*15>>4)+data;
@@ -396,8 +436,8 @@ void GetCurrent(void)//10ms
 	} 
 	
 	data = (data >= cur_offset)?data - cur_offset:0;
-
-  MC_SetCurrentMeasured((u16)ADC_TOMILLIAMP(data));
+	
+  MC_SetCurrentMeasured((u16)ADC_TOMILLIAMP(data*0.81));
 
 	if (data > MILLIAMP_TOADC(BUS_CURRENT_CONTINUE))
 	{
@@ -422,7 +462,7 @@ void GetBusVoltage( void )
 		u16 data;
 		static u32 LastVal_8 = PWR_BUS_VOLTAGE16<<3;
 		
-		ADC_Attr.ADC_Buffer[ ADC_IndexOfBUS ] = ADC_GetResult(ADC_CH_12);
+		ADC_Attr.ADC_Buffer[ ADC_IndexOfBUS ] = ADC_GetResult(ADC_CH_15);
 		data = ADC_Attr.ADC_Buffer[ ADC_IndexOfBUS ];
 	
 		LastVal_8 = (LastVal_8*7>>3)+data;
@@ -524,17 +564,20 @@ void GetUserAsyncAdc(void)//10ms
 	
 	if(Acce_Attr.SpeedStartStop < (UserSetSpeed>>2))
   {
-    Acce_Attr.SpeedStartStop += (UserSetSpeed>>7);
+//    Acce_Attr.SpeedStartStop += (UserSetSpeed>>10);
+		Acce_Attr.SpeedStartStop++;
   } else if(Acce_Attr.SpeedStartStop < UserSetSpeed)
   {
-    Acce_Attr.SpeedStartStop += (UserSetSpeed>>4);
+//    Acce_Attr.SpeedStartStop += (UserSetSpeed>>8);
+		Acce_Attr.SpeedStartStop++;
   } else
   {
     if(UserSetSpeed == 0)
 		{
 			if(Acce_Attr.SpeedStartStop > MIN_SPEED_RPM)
 			{
-				Acce_Attr.SpeedStartStop -= (Acce_Attr.SpeedStartStop>>1);
+//				Acce_Attr.SpeedStartStop -= (Acce_Attr.SpeedStartStop>>1);
+				Acce_Attr.SpeedStartStop-=2;
 			} else
 			{
 				Acce_Attr.SpeedStartStop = 0;
