@@ -542,7 +542,8 @@ void BrakeMotor( void )
     
 		//É²³µ
 		EPWM->LOCK = EPWM_LOCK_P1B_WRITE_KEY;	
-		EPWM->MASK = MASKEN2|MASKEN3|MASKEN4|MASKEN5|MASKD3|MASKD5;
+//		EPWM->MASK = MASKEN2|MASKEN3|MASKEN4|MASKEN5|MASKD3|MASKD5;
+		EPWM->MASK = MASKEN0|MASKEN1|MASKEN2|MASKEN3|MASKEN4|MASKEN5|MASKD3|MASKD5;
 		EPWM->LOCK = 0x0;	
 	
     #if (LOWSIDE_PWM_OUTPUT_ENABLE == 0)
@@ -684,6 +685,14 @@ void StartMotor( void )
   // Set Startup Duty
 	Set_Duty(data);
 	MC_Attr.MT_Speed.DutyCycle_Start = data;
+	
+//	ACMP_Stop(ACMP0);
+//	if(MC_GetBusVoltage() < 9500) {
+//		ACMP_EnableHYS( ACMP0 ,ACMP_HYS_BOUTH, ACMP_HYS_S_10);
+//	} else {
+//		ACMP_EnableHYS( ACMP0 ,ACMP_HYS_BOUTH, ACMP_HYS_S_20);
+//	}
+//	ACMP_Start(ACMP0);
   
   MC_Attr.Phase_State = PHASE_ZERO; 
 }

@@ -1,0 +1,1741 @@
+Component: ARM Compiler 5.06 update 6 (build 750) Tool: armlink [4d35ed]
+
+==============================================================================
+
+Section Cross References
+
+    main.o(i.main) refers to system_cms32m6510.o(i.SystemCoreClockUpdate) for SystemCoreClockUpdate
+    main.o(i.main) refers to demo_systick.o(i.Systick_Config) for Systick_Config
+    main.o(i.main) refers to mc_statemachine.o(i.StateMachineExec) for StateMachineExec
+    main.o(i.main) refers to ual.o(i.UAL_StateExec) for UAL_StateExec
+    demo_systick.o(i.SBSP_Config) refers to gpio.o(i.GPIO_Init) for GPIO_Init
+    demo_systick.o(i.SBSP_Config) refers to gpio.o(i.PORT_ClrBit) for PORT_ClrBit
+    demo_systick.o(i.SysTick_Handler) refers to timing_delay.o(i.TimingTick_Increment) for TimingTick_Increment
+    demo_systick.o(i.SysTick_Handler) refers to vtimer.o(i.vtimer_HandlerOfUpdate) for vtimer_HandlerOfUpdate
+    demo_systick.o(i.Systick_Config) refers to demo_systick.o(i.__NVIC_SetPriority) for __NVIC_SetPriority
+    hal.o(i.HAL_BAT_GetCapacityForPack) refers to hal.o(i.HAL_BAT_GetCapacityForVoltage) for HAL_BAT_GetCapacityForVoltage
+    hal.o(i.HAL_BAT_GetCapacityForPack2) refers to hal.o(i.HAL_BAT_GetCapacityForVoltage) for HAL_BAT_GetCapacityForVoltage
+    hal.o(i.HAL_BAT_GetCapacityForVoltage) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    hal.o(i.HAL_BAT_GetPackCapacity_Hysteresis) refers to hal.o(i.HAL_BAT_GetCapacityForPack) for HAL_BAT_GetCapacityForPack
+    hal.o(i.HAL_BAT_GetPackCapacity_Hysteresis) refers to hal.o(i._HysteresisFunc) for _HysteresisFunc
+    hal.o(i.HAL_KeyCombinationHandler) refers to hal.o(i.HAL_KeySingleHandler) for HAL_KeySingleHandler
+    hal.o(i.HAL_KeyCombinationHandler) refers to timing_delay.o(i.Timer_Reset) for Timer_Reset
+    hal.o(i.HAL_KeyCombinationHandler) refers to timing_delay.o(i.Timer_IsOut) for Timer_IsOut
+    hal.o(i.HAL_KeyCombinationHandler) refers to hal.o(.bss) for KTimer_Debounce
+    hal.o(i.HAL_KeyCombinationHandler) refers to hal.o(.data) for k_op_cnt
+    hal.o(i.HAL_KeyFilter) refers to ual.o(i._KEY_READ) for _KEY_READ
+    hal.o(i.HAL_KeyFilter) refers to hal.o(.data) for KPF
+    hal.o(i.HAL_KeySingleHandler) refers to hal.o(i.HAL_KeyFilter) for HAL_KeyFilter
+    hal.o(i.HAL_KeySingleHandler) refers to timing_delay.o(i.Timer_GetDetaVal) for Timer_GetDetaVal
+    hal.o(i.HAL_KeySingleHandler) refers to timing_delay.o(i.Timer_Reset) for Timer_Reset
+    hal.o(i.HAL_KeySingleHandler) refers to hal.o(.data) for kpval
+    hal.o(i.HAL_KeySingleHandler) refers to hal.o(.bss) for KTimer_Valid
+    hal.o(i.HAL_WS2812_Data_Load) refers to hal.o(.data) for WS2812_NUMS
+    hal.o(i.HAL_WS2812_Data_Load) refers to hal.o(.bss) for WS2812_BUFFER
+    hal.o(i.HAL_WS2812_NUMS_CONFIG) refers to hal.o(.data) for WS2812_NUMS
+    hal.o(i.HAL_WS2812_Update) refers to ual.o(i._Data_Transmit) for _Data_Transmit
+    hal.o(i.HAL_WS2812_Update) refers to hal.o(.bss) for WS2812_BUFFER
+    hal.o(i.HAL_WS2812_Update) refers to hal.o(.data) for WS2812_NUMS
+    hal.o(i._HysteresisFunc) refers to hal.o(.bss) for buf
+    hal.o(i._Wheel_Color) refers to hal.o(i._RGB2COLOR) for _RGB2COLOR
+    timing_delay.o(i.Timer_GetDetaVal) refers to timing_delay.o(.data) for TimingTick
+    timing_delay.o(i.Timer_IsOut) refers to timing_delay.o(.data) for TimingTick
+    timing_delay.o(i.Timer_Reset) refers to timing_delay.o(.data) for TimingTick
+    timing_delay.o(i.Timer_UserTickReset) refers to timing_delay.o(.data) for TimingTick
+    timing_delay.o(i.TimingTick_Get) refers to timing_delay.o(.data) for TimingTick
+    timing_delay.o(i.TimingTick_Increment) refers to timing_delay.o(.data) for TimingTick
+    ual.o(i.ReadSysPara) refers to flash.o(ram_fetch_code) for flashRead
+    ual.o(i.ReadSysPara) refers to ual.o(.data) for SPara
+    ual.o(i.SaveSysPara) refers to flash.o(ram_fetch_code) for EraseSector
+    ual.o(i.SaveSysPara) refers to ual.o(.data) for SPara
+    ual.o(i.UAL_StateExec) refers to timing_delay.o(i.Timer_IsOut) for Timer_IsOut
+    ual.o(i.UAL_StateExec) refers to timing_delay.o(i.Timer_Reset) for Timer_Reset
+    ual.o(i.UAL_StateExec) refers to hal.o(i.HAL_KeyCombinationHandler) for HAL_KeyCombinationHandler
+    ual.o(i.UAL_StateExec) refers to ual.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    ual.o(i.UAL_StateExec) refers to mc_bldc_motor.o(i.MC_GetHeatsinkTemperature) for MC_GetHeatsinkTemperature
+    ual.o(i.UAL_StateExec) refers to mc_bldc_adc.o(i.User_setpwm) for User_setpwm
+    ual.o(i.UAL_StateExec) refers to ual.o(.data) for Timer
+    ual.o(i._Data_Transmit) refers to ssp.o(i.SSP_SendData) for SSP_SendData
+    ual.o(i._KEY_READ) refers to gpio.o(i.PORT_GetBit) for PORT_GetBit
+    gpio.o(i.GPIO_Init) refers to ual.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    gpio.o(i.PORT_GetBitValue) refers to gpio.o(i.PORT_GetBit) for PORT_GetBit
+    cgc.o(i.CGC_HSI_CFG_AS_FCLK) refers to cgc.o(.data) for USE_HSI_SYSTYEM_CLOCK
+    cgc.o(i.CGC_LSI_CFG_AS_FCLK) refers to cgc.o(.data) for USE_LSI_SYSTYEM_CLOCK
+    system_cms32m6510.o(i.CLK_GetHocoFreq) refers to ual.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    system_cms32m6510.o(i.SystemCoreClockUpdate) refers to system_cms32m6510.o(i.CLK_GetHocoFreq) for CLK_GetHocoFreq
+    system_cms32m6510.o(i.SystemCoreClockUpdate) refers to system_cms32m6510.o(.data) for SystemCoreClock
+    system_cms32m6510.o(i.SystemInit) refers to system_cms32m6510.o(i.CLK_GetHocoFreq) for CLK_GetHocoFreq
+    system_cms32m6510.o(i.SystemInit) refers to system_cms32m6510.o(.data) for SystemCoreClock
+    startup_cms32m6510.o(STACK) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_cms32m6510.o(HEAP) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_cms32m6510.o(RESET) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_cms32m6510.o(RESET) refers to startup_cms32m6510.o(STACK) for __initial_sp
+    startup_cms32m6510.o(RESET) refers to startup_cms32m6510.o(.text) for Reset_Handler
+    startup_cms32m6510.o(RESET) refers to demo_systick.o(i.SysTick_Handler) for SysTick_Handler
+    startup_cms32m6510.o(RESET) refers to system_cms32m6510.o(i.LVI_IRQHandler) for LVI_IRQHandler
+    startup_cms32m6510.o(RESET) refers to mc_bldc_tim.o(i.EPWM_IRQHandler) for EPWM_IRQHandler
+    startup_cms32m6510.o(RESET) refers to mc_bldc_adc.o(i.ACMP_IRQHandler) for ACMP_IRQHandler
+    startup_cms32m6510.o(RESET) refers to ual.o(i.FMC_IRQHandler) for FMC_IRQHandler
+    startup_cms32m6510.o(.text) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_cms32m6510.o(.text) refers to system_cms32m6510.o(i.SystemInit) for SystemInit
+    startup_cms32m6510.o(.text) refers to __main.o(!!!main) for __main
+    startup_cms32m6510.o(.text) refers to startup_cms32m6510.o(HEAP) for Heap_Mem
+    startup_cms32m6510.o(.text) refers to startup_cms32m6510.o(STACK) for Stack_Mem
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to cgc.o(i.CGC_PER13PeriphClockCmd) for CGC_PER13PeriphClockCmd
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to gpio.o(i.GPIO_Init) for GPIO_Init
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP0_CenterAliagn_Enable) for ACMP0_CenterAliagn_Enable
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_ConfigPositive) for ACMP_ConfigPositive
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_ConfigNegative) for ACMP_ConfigNegative
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMPOut_Enable) for ACMPOut_Enable
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_Filter_Config) for ACMP_Filter_Config
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_DisableEventOut) for ACMP_DisableEventOut
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_ConfigEventAndIntMode) for ACMP_ConfigEventAndIntMode
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_EnableInt) for ACMP_EnableInt
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to mc_bldc_adc.o(i.__NVIC_SetPriority) for __NVIC_SetPriority
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_EnableHYS) for ACMP_EnableHYS
+    mc_bldc_adc.o(i.ACMP_ACMP0_Config) refers to acmp.o(i.ACMP_Start) for ACMP_Start
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to acmp.o(i.ACMP_GetIntFlag) for ACMP_GetIntFlag
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to acmp.o(i.ACMP_ClearIntFlag) for ACMP_ClearIntFlag
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to mc_bldc_adc.o(i.GetStepTime) for GetStepTime
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to mc_bldc_adc.o(i.SpeedMeasurement) for SpeedMeasurement
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to mc_bldc_drive.o(i.ComHandler) for ComHandler
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to mc_bldc_drive.o(.data) for ACMP_Attr
+    mc_bldc_adc.o(i.ACMP_IRQHandler) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_adc.o(i.ADC1_Config) refers to cgc.o(i.CGC_PER13PeriphClockCmd) for CGC_PER13PeriphClockCmd
+    mc_bldc_adc.o(i.ADC1_Config) refers to adc.o(i.ADC_ConfigRunMode) for ADC_ConfigRunMode
+    mc_bldc_adc.o(i.ADC1_Config) refers to adc.o(i.ADC_ConfigChannelSwitchMode) for ADC_ConfigChannelSwitchMode
+    mc_bldc_adc.o(i.ADC1_Config) refers to adc.o(i.ADC_DisableChargeAndDischarge) for ADC_DisableChargeAndDischarge
+    mc_bldc_adc.o(i.ADC1_Config) refers to adc.o(i.ADC_ConfigVREF) for ADC_ConfigVREF
+    mc_bldc_adc.o(i.ADC1_Config) refers to adc.o(i.ADC_EnableScanChannel) for ADC_EnableScanChannel
+    mc_bldc_adc.o(i.ADC1_Config) refers to mc_bldc_adc.o(i.__NVIC_SetPriority) for __NVIC_SetPriority
+    mc_bldc_adc.o(i.ADC1_Config) refers to adc.o(i.ADC_Start) for ADC_Start
+    mc_bldc_adc.o(i.ADC1_Config) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.ADC1_Config) refers to mc_bldc_adc.o(.data) for hDutyCntTh
+    mc_bldc_adc.o(i.ADCLDO_Init) refers to cgc.o(i.CGC_PER13PeriphClockCmd) for CGC_PER13PeriphClockCmd
+    mc_bldc_adc.o(i.ADCLDO_Init) refers to adcldo.o(i.ADCLDO_OutVlotageSel) for ADCLDO_OutVlotageSel
+    mc_bldc_adc.o(i.ADCLDO_Init) refers to adcldo.o(i.ADCLDO_Enable) for ADCLDO_Enable
+    mc_bldc_adc.o(i.ADC_AppManager) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_adc.o(i.ADC_AppManager) refers to mc_bldc_adc.o(i.GetUserAsyncAdc) for GetUserAsyncAdc
+    mc_bldc_adc.o(i.BSP_Config) refers to gpio.o(i.GPIO_Init) for GPIO_Init
+    mc_bldc_adc.o(i.Enable_SampleOfBEMF) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.Enable_SampleOfCurrent) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.Enable_SampleOfUserSync) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.GetBusVoltage) refers to adc.o(i.ADC_GetResult) for ADC_GetResult
+    mc_bldc_adc.o(i.GetBusVoltage) refers to dflti.o(.text) for __aeabi_ui2d
+    mc_bldc_adc.o(i.GetBusVoltage) refers to dmul.o(.text) for __aeabi_dmul
+    mc_bldc_adc.o(i.GetBusVoltage) refers to ddiv.o(.text) for __aeabi_ddiv
+    mc_bldc_adc.o(i.GetBusVoltage) refers to dfixui.o(.text) for __aeabi_d2uiz
+    mc_bldc_adc.o(i.GetBusVoltage) refers to mc_bldc_motor.o(i.MC_SetBusVoltage) for MC_SetBusVoltage
+    mc_bldc_adc.o(i.GetBusVoltage) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.GetBusVoltage) refers to mc_bldc_adc.o(.data) for LastVal_8
+    mc_bldc_adc.o(i.GetCurrent) refers to adc.o(i.ADC_GetResult) for ADC_GetResult
+    mc_bldc_adc.o(i.GetCurrent) refers to mc_statemachine.o(i.MT_StateIsIdle) for MT_StateIsIdle
+    mc_bldc_adc.o(i.GetCurrent) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_adc.o(i.GetCurrent) refers to dflti.o(.text) for __aeabi_ui2d
+    mc_bldc_adc.o(i.GetCurrent) refers to dmul.o(.text) for __aeabi_dmul
+    mc_bldc_adc.o(i.GetCurrent) refers to dfixui.o(.text) for __aeabi_d2uiz
+    mc_bldc_adc.o(i.GetCurrent) refers to mc_bldc_motor.o(i.MC_SetCurrentMeasured) for MC_SetCurrentMeasured
+    mc_bldc_adc.o(i.GetCurrent) refers to drlef.o(x$fpl$drleqf) for __aeabi_cdrcmple
+    mc_bldc_adc.o(i.GetCurrent) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.GetCurrent) refers to mc_bldc_adc.o(.data) for LastVal_16
+    mc_bldc_adc.o(i.GetNeutralPoint) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.GetStepTime) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_adc.o(i.GetTemperature) refers to adc.o(i.ADC_GetResult) for ADC_GetResult
+    mc_bldc_adc.o(i.GetTemperature) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_adc.o(i.GetTemperature) refers to mc_bldc_motor.o(i.MC_SetHeatsinkTemperature) for MC_SetHeatsinkTemperature
+    mc_bldc_adc.o(i.GetTemperature) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.GetTemperature) refers to mc_bldc_adc.o(.data) for LastVal_8
+    mc_bldc_adc.o(i.GetUserAsyncAdc) refers to mc_bldc_motor.o(i.MC_SetTargetrotorspeed) for MC_SetTargetrotorspeed
+    mc_bldc_adc.o(i.GetUserAsyncAdc) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.GetUserAsyncAdc) refers to mc_bldc_adc.o(.data) for UserSetPWM
+    mc_bldc_adc.o(i.GetUserAsyncAdc) refers to mc_bldc_drive.o(.data) for Acce_Attr
+    mc_bldc_adc.o(i.GetUserSyncAdc) refers to mc_bldc_drive.o(.bss) for ADC_Attr
+    mc_bldc_adc.o(i.Init_ADC) refers to mc_bldc_adc.o(i.BSP_Config) for BSP_Config
+    mc_bldc_adc.o(i.Init_ADC) refers to mc_bldc_adc.o(i.ACMP_ACMP0_Config) for ACMP_ACMP0_Config
+    mc_bldc_adc.o(i.Init_ADC) refers to mc_bldc_adc.o(i.ADCLDO_Init) for ADCLDO_Init
+    mc_bldc_adc.o(i.Init_ADC) refers to mc_bldc_adc.o(i.PGA_PGA1_Config) for PGA_PGA1_Config
+    mc_bldc_adc.o(i.Init_ADC) refers to mc_bldc_adc.o(i.ADC1_Config) for ADC1_Config
+    mc_bldc_adc.o(i.MC_BEMF_SetSamplePoint) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_adc.o(i.MC_BEMF_SetSamplePoint) refers to mc_bldc_adc.o(.data) for hDutyCntTh
+    mc_bldc_adc.o(i.PGA_PGA1_Config) refers to cgc.o(i.CGC_PER13PeriphClockCmd) for CGC_PER13PeriphClockCmd
+    mc_bldc_adc.o(i.PGA_PGA1_Config) refers to pga.o(i.PGA_VrefCtrl) for PGA_VrefCtrl
+    mc_bldc_adc.o(i.PGA_PGA1_Config) refers to pga.o(i.PGA_ConfigGain) for PGA_ConfigGain
+    mc_bldc_adc.o(i.PGA_PGA1_Config) refers to pga.o(i.PGA_ModeSet) for PGA_ModeSet
+    mc_bldc_adc.o(i.PGA_PGA1_Config) refers to pga.o(i.PGA_Start) for PGA_Start
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to cgc.o(i.CGC_PER12PeriphClockCmd) for CGC_PER12PeriphClockCmd
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to ssp.o(i.SSP_ConfigClk) for SSP_ConfigClk
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to ssp.o(i.SSP_ConfigRunMode) for SSP_ConfigRunMode
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to ssp.o(i.SSP_EnableMasterMode) for SSP_EnableMasterMode
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to ssp.o(i.SSP_DisableMasterAutoControlCS) for SSP_DisableMasterAutoControlCS
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to gpio.o(i.GPIO_Init) for GPIO_Init
+    mc_bldc_adc.o(i.SPI_Master_Mode) refers to ssp.o(i.SSP_Start) for SSP_Start
+    mc_bldc_adc.o(i.SpeedMeasurement) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_adc.o(i.User_setpwm) refers to mc_bldc_adc.o(.data) for UserSetPWM
+    mc_bldc_drive.o(i.AlignRotor) refers to epwm.o(i.EPWM_ConfigChannelSymDuty) for EPWM_ConfigChannelSymDuty
+    mc_bldc_drive.o(i.AlignRotor) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.AlignRotor) refers to epwm.o(i.EPWM_EnableDeadZone) for EPWM_EnableDeadZone
+    mc_bldc_drive.o(i.AlignRotor) refers to vtimer.o(i.vtimer_IsElapsed) for vtimer_IsElapsed
+    mc_bldc_drive.o(i.AlignRotor) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_drive.o(i.AlignRotor) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.AlignRotor) refers to mc_bldc_drive.o(.data) for PhaseSteps
+    mc_bldc_drive.o(i.BootStrap) refers to vtimer.o(i.vtimer_IsElapsed) for vtimer_IsElapsed
+    mc_bldc_drive.o(i.BrakeMotor) refers to epwm.o(i.EPWM_ConfigChannelSymDuty) for EPWM_ConfigChannelSymDuty
+    mc_bldc_drive.o(i.BrakeMotor) refers to epwm.o(i.EPWM_DisableZeroInt) for EPWM_DisableZeroInt
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_drive.o(i.Get_Phase_State) for Get_Phase_State
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_drive.o(i.Commutate_Motor) for Commutate_Motor
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_adc.o(i.Enable_SampleOfUserSync) for Enable_SampleOfUserSync
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_drive.o(i.Set_Phase_State) for Set_Phase_State
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_adc.o(i.Enable_SampleOfBEMF) for Enable_SampleOfBEMF
+    mc_bldc_drive.o(i.ComHandler) refers to acmp.o(i.ACMP_ConfigPositive) for ACMP_ConfigPositive
+    mc_bldc_drive.o(i.ComHandler) refers to acmp.o(i.ACMP_ConfigEventAndIntMode) for ACMP_ConfigEventAndIntMode
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_adc.o(i.Enable_SampleOfCurrent) for Enable_SampleOfCurrent
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_drive.o(.data) for ACMP_Attr
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.ComHandler) refers to mc_bldc_drive.o(.constdata) for RAMP_TABLE
+    mc_bldc_drive.o(i.Commutate_Motor) refers to mc_bldc_motor.o(i.MC_GetDemagTime) for MC_GetDemagTime
+    mc_bldc_drive.o(i.Commutate_Motor) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.Commutate_Motor) refers to mc_bldc_drive.o(.data) for BEMFSteps
+    mc_bldc_drive.o(i.DelayCoefAdjust) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.Get_Phase_State) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.MC_Drive) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.MC_Drive) refers to mc_bldc_drive.o(i.MC_GetSpeed) for MC_GetSpeed
+    mc_bldc_drive.o(i.MC_Drive) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_drive.o(i.MC_Drive) refers to mc_bldc_drive.o(i.MC_GetDelayCoef) for MC_GetDelayCoef
+    mc_bldc_drive.o(i.MC_Drive) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.MC_GetDelayCoef) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.MC_GetSpeed) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_drive.o(i.MC_GetSpeed) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.Set_Duty) refers to mc_bldc_drive.o(i.DelayCoefAdjust) for DelayCoefAdjust
+    mc_bldc_drive.o(i.Set_Duty) refers to epwm.o(i.EPWM_EnableDeadZone) for EPWM_EnableDeadZone
+    mc_bldc_drive.o(i.Set_Duty) refers to epwm.o(i.EPWM_ConfigChannelSymDuty) for EPWM_ConfigChannelSymDuty
+    mc_bldc_drive.o(i.Set_Duty) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.Set_Phase_State) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.StartMotor) refers to mc_bldc_adc.o(i.Enable_SampleOfBEMF) for Enable_SampleOfBEMF
+    mc_bldc_drive.o(i.StartMotor) refers to acmp.o(i.ACMP_ConfigPositive) for ACMP_ConfigPositive
+    mc_bldc_drive.o(i.StartMotor) refers to acmp.o(i.ACMP_ConfigEventAndIntMode) for ACMP_ConfigEventAndIntMode
+    mc_bldc_drive.o(i.StartMotor) refers to mc_bldc_drive.o(i.Set_Duty) for Set_Duty
+    mc_bldc_drive.o(i.StartMotor) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.StartMotor) refers to mc_bldc_drive.o(.constdata) for RAMP_TABLE
+    mc_bldc_drive.o(i.StartMotor) refers to mc_bldc_drive.o(.data) for BEMFSteps
+    mc_bldc_drive.o(i.StopMotor) refers to epwm.o(i.EPWM_DisableZeroInt) for EPWM_DisableZeroInt
+    mc_bldc_drive.o(i.StopMotor) refers to mc_bldc_adc.o(i.Enable_SampleOfUserSync) for Enable_SampleOfUserSync
+    mc_bldc_drive.o(i.devChkHWErr) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.devChkHWErrClr) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.devChkHWErrEnd) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveIdle) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveInit) refers to mc_bldc_motor.o(i.Get_BLDC_Struct) for Get_BLDC_Struct
+    mc_bldc_drive.o(i.dev_driveInit) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    mc_bldc_drive.o(i.dev_driveInit) refers to mc_bldc_tim.o(i.Init_TIM1) for Init_TIM1
+    mc_bldc_drive.o(i.dev_driveInit) refers to mc_bldc_adc.o(i.Init_ADC) for Init_ADC
+    mc_bldc_drive.o(i.dev_driveInit) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.dev_driveInit) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveInit) refers to mc_bldc_adc.o(i.ADC_AppManager) for ADC_AppManager
+    mc_bldc_drive.o(i.dev_driveInit) refers to mc_bldc_drive.o(i.MC_Drive) for MC_Drive
+    mc_bldc_drive.o(i.dev_driveRun) refers to mc_bldc_drive.o(i.dev_driveStop) for dev_driveStop
+    mc_bldc_drive.o(i.dev_driveRun) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to ual.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to mc_bldc_drive.o(i.BootStrap) for BootStrap
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to mc_bldc_drive.o(i.AlignRotor) for AlignRotor
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to mc_bldc_drive.o(i.StartMotor) for StartMotor
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to epwm.o(i.EPWM_EnableZeroInt) for EPWM_EnableZeroInt
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to mc_bldc_drive.o(i.dev_driveStop) for dev_driveStop
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveStartUp) refers to mc_bldc_drive.o(i.dev_driveUpdate) for dev_driveUpdate
+    mc_bldc_drive.o(i.dev_driveStartUpInit) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.dev_driveStartUpInit) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveStartUpInit) refers to mc_bldc_drive.o(.constdata) for BEMFSteps_CW
+    mc_bldc_drive.o(i.dev_driveStartUpInit) refers to mc_bldc_drive.o(.data) for BEMFSteps
+    mc_bldc_drive.o(i.dev_driveStop) refers to vtimer.o(i.vtimer_KillTimer) for vtimer_KillTimer
+    mc_bldc_drive.o(i.dev_driveStop) refers to mc_bldc_drive.o(i.StopMotor) for StopMotor
+    mc_bldc_drive.o(i.dev_driveStop) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveUpdate) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.dev_driveUpdate) refers to mc_bldc_drive.o(i.Set_Duty) for Set_Duty
+    mc_bldc_drive.o(i.dev_driveUpdate) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveWait) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_bldc_drive.o(i.dev_driveWait) refers to mc_bldc_drive.o(i.BrakeMotor) for BrakeMotor
+    mc_bldc_drive.o(i.dev_driveWait) refers to vtimer.o(i.vtimer_IsElapsed) for vtimer_IsElapsed
+    mc_bldc_drive.o(i.dev_driveWait) refers to mc_bldc_drive.o(i.StopMotor) for StopMotor
+    mc_bldc_drive.o(i.dev_driveWait) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_drive.o(i.dev_driveWait) refers to mc_bldc_drive.o(.data) for st_tim
+    mc_bldc_drive.o(.data) refers to mc_bldc_drive.o(.constdata) for PhaseSteps_CW
+    mc_bldc_motor.o(i.Get_BLDC_Const) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.Get_BLDC_Struct) refers to mc_bldc_motor.o(.constdata) for pBLDC_Struct
+    mc_bldc_motor.o(i.Get_BLDC_Var) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetAutoDelay) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetBusVoltage) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetCurrentMeasured) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetCurrentReference) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    mc_bldc_motor.o(i.MC_GetCurrentReference) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetDemagTime) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetDutycycle) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_motor.o(i.MC_GetDutycycle) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetDutycycle_cnt) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetFallingDelay) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetFastDemag) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetHeatsinkTemperature) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetMeasuredrotorspeed) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetMinimumOffTime) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetRisingDelay) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetSpeedKD) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetSpeedKI) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetSpeedKP) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetTargetrotorspeed) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_GetToggleMode) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetAutoDelay) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetBusVoltage) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetCurrentMeasured) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetDemagTime) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetDutycycle) refers to aeabi_sdiv.o(.text) for __aeabi_uidivmod
+    mc_bldc_motor.o(i.MC_SetDutycycle) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetDutycycle_cnt) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetFallingDelay) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetFastDemag) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetHeatsinkTemperature) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetMinimumOffTime) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetRisingDelay) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetSpeedKD) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetSpeedKI) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetSpeedKP) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetTargetrotorspeed) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.MC_SetToggleMode) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(i.mC_SetCurrentReference) refers to mc_bldc_motor.o(.constdata) for sBLDC_Struct
+    mc_bldc_motor.o(.constdata) refers to mc_pid_regulators.o(i.PI_Regulator) for PI_Regulator
+    mc_bldc_motor.o(.constdata) refers to mc_bldc_motor.o(.data) for sPID_SPEED_Var
+    mc_bldc_tim.o(i.EPWM_IRQHandler) refers to epwm.o(i.EPWM_GetZeroIntFlag) for EPWM_GetZeroIntFlag
+    mc_bldc_tim.o(i.EPWM_IRQHandler) refers to epwm.o(i.EPWM_ClearZeroIntFlag) for EPWM_ClearZeroIntFlag
+    mc_bldc_tim.o(i.EPWM_IRQHandler) refers to mc_bldc_drive.o(i.ComHandler) for ComHandler
+    mc_bldc_tim.o(i.EPWM_IRQHandler) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_ConfigRunMode) for EPWM_ConfigRunMode
+    mc_bldc_tim.o(i.Init_TIM1) refers to cgc.o(i.CGC_PER11PeriphClockCmd) for CGC_PER11PeriphClockCmd
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_ConfigChannelClk) for EPWM_ConfigChannelClk
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_ConfigChannelPeriod) for EPWM_ConfigChannelPeriod
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_ConfigChannelSymDuty) for EPWM_ConfigChannelSymDuty
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_EnableDeadZone) for EPWM_EnableDeadZone
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_DisableReverseOutput) for EPWM_DisableReverseOutput
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_EnableAutoLoadMode) for EPWM_EnableAutoLoadMode
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_ConfigLoadAndIntMode) for EPWM_ConfigLoadAndIntMode
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_AllBrakeDisable) for EPWM_AllBrakeDisable
+    mc_bldc_tim.o(i.Init_TIM1) refers to mc_bldc_tim.o(i.__NVIC_SetPriority) for __NVIC_SetPriority
+    mc_bldc_tim.o(i.Init_TIM1) refers to gpio.o(i.GPIO_Init) for GPIO_Init
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_EnableChannelRemap) for EPWM_EnableChannelRemap
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_EnableOutput) for EPWM_EnableOutput
+    mc_bldc_tim.o(i.Init_TIM1) refers to epwm.o(i.EPWM_Start) for EPWM_Start
+    mc_bldc_tim.o(i.Init_TIM1) refers to mc_bldc_drive.o(.bss) for MC_Attr
+    mc_pid_regulators.o(i.PID_Regulator) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    mc_pid_regulators.o(i.PI_Regulator) refers to aeabi_sdiv.o(.text) for __aeabi_idivmod
+    mc_statemachine.o(i.MT_StateIsIdle) refers to mc_statemachine.o(.data) for bState
+    mc_statemachine.o(i.StateMachineExec) refers to ual.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_reset) for sm_reset
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_idle) for sm_idle
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_startinit) for sm_startinit
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_start) for sm_start
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_run) for sm_run
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_stop) for sm_stop
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_wait) for sm_wait
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_fault) for sm_fault
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(i.sm_faultover) for sm_faultover
+    mc_statemachine.o(i.StateMachineExec) refers to mc_statemachine.o(.data) for bState
+    mc_statemachine.o(i.sm_fault) refers to mc_bldc_drive.o(i.dev_driveFault) for dev_driveFault
+    mc_statemachine.o(i.sm_fault) refers to mc_bldc_drive.o(i.dev_driveStop) for dev_driveStop
+    mc_statemachine.o(i.sm_fault) refers to vtimer.o(i.vtimer_ConfigTimer) for vtimer_ConfigTimer
+    mc_statemachine.o(i.sm_fault) refers to mc_bldc_drive.o(i.devChkHWErrEnd) for devChkHWErrEnd
+    mc_statemachine.o(i.sm_fault) refers to mc_statemachine.o(.data) for st_fault
+    mc_statemachine.o(i.sm_faultover) refers to mc_bldc_drive.o(i.devChkHWErrEnd) for devChkHWErrEnd
+    mc_statemachine.o(i.sm_faultover) refers to vtimer.o(i.vtimer_IsElapsed) for vtimer_IsElapsed
+    mc_statemachine.o(i.sm_faultover) refers to mc_bldc_drive.o(i.devChkHWErrClr) for devChkHWErrClr
+    mc_statemachine.o(i.sm_faultover) refers to mc_statemachine.o(.data) for FaultingState
+    mc_statemachine.o(i.sm_idle) refers to mc_bldc_drive.o(i.dev_driveIdle) for dev_driveIdle
+    mc_statemachine.o(i.sm_idle) refers to mc_bldc_drive.o(i.devChkHWErr) for devChkHWErr
+    mc_statemachine.o(i.sm_idle) refers to mc_bldc_motor.o(i.MC_GetTargetrotorspeed) for MC_GetTargetrotorspeed
+    mc_statemachine.o(i.sm_idle) refers to mc_statemachine.o(.data) for Cur_Dir
+    mc_statemachine.o(i.sm_reset) refers to vtimer.o(i.vtimer_init) for vtimer_init
+    mc_statemachine.o(i.sm_reset) refers to mc_bldc_drive.o(i.dev_driveInit) for dev_driveInit
+    mc_statemachine.o(i.sm_reset) refers to mc_statemachine.o(.data) for FaultingState
+    mc_statemachine.o(i.sm_run) refers to mc_bldc_drive.o(i.dev_driveRun) for dev_driveRun
+    mc_statemachine.o(i.sm_run) refers to mc_bldc_drive.o(i.devChkHWErr) for devChkHWErr
+    mc_statemachine.o(i.sm_run) refers to mc_bldc_motor.o(i.MC_GetTargetrotorspeed) for MC_GetTargetrotorspeed
+    mc_statemachine.o(i.sm_run) refers to mc_statemachine.o(.data) for Cur_Dir
+    mc_statemachine.o(i.sm_run) refers to mc_bldc_drive.o(.data) for Acce_Attr
+    mc_statemachine.o(i.sm_start) refers to mc_bldc_drive.o(i.dev_driveStartUp) for dev_driveStartUp
+    mc_statemachine.o(i.sm_start) refers to mc_bldc_drive.o(i.devChkHWErr) for devChkHWErr
+    mc_statemachine.o(i.sm_start) refers to mc_bldc_motor.o(i.MC_GetTargetrotorspeed) for MC_GetTargetrotorspeed
+    mc_statemachine.o(i.sm_start) refers to mc_statemachine.o(.data) for Cur_Dir
+    mc_statemachine.o(i.sm_startinit) refers to mc_bldc_drive.o(i.dev_driveStartUpInit) for dev_driveStartUpInit
+    mc_statemachine.o(i.sm_startinit) refers to mc_bldc_drive.o(i.devChkHWErr) for devChkHWErr
+    mc_statemachine.o(i.sm_startinit) refers to mc_bldc_motor.o(i.MC_GetTargetrotorspeed) for MC_GetTargetrotorspeed
+    mc_statemachine.o(i.sm_startinit) refers to mc_statemachine.o(.data) for FaultingState
+    mc_statemachine.o(i.sm_stop) refers to mc_bldc_drive.o(i.dev_driveStop) for dev_driveStop
+    mc_statemachine.o(i.sm_stop) refers to mc_bldc_drive.o(i.devChkHWErr) for devChkHWErr
+    mc_statemachine.o(i.sm_stop) refers to mc_statemachine.o(.data) for FaultingState
+    mc_statemachine.o(i.sm_wait) refers to mc_bldc_drive.o(i.dev_driveWait) for dev_driveWait
+    mc_statemachine.o(i.sm_wait) refers to mc_bldc_drive.o(i.devChkHWErr) for devChkHWErr
+    mc_statemachine.o(i.sm_wait) refers to mc_statemachine.o(.data) for FaultingState
+    vtimer.o(i.vtimer_ConfigTimer) refers to vtimer.o(.bss) for sVtimer
+    vtimer.o(i.vtimer_HandlerOfUpdate) refers to vtimer.o(.bss) for sVtimer
+    vtimer.o(i.vtimer_IsElapsed) refers to vtimer.o(.bss) for sVtimer
+    vtimer.o(i.vtimer_KillTimer) refers to vtimer.o(.bss) for sVtimer
+    vtimer.o(i.vtimer_init) refers to vtimer.o(.bss) for sVtimer
+    __main.o(!!!main) refers to __rtentry.o(.ARM.Collect$$rtentry$$00000000) for __rt_entry
+    ddiv.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    ddiv.o(.text) refers to ddiv.o(.constdata) for .constdata
+    ddiv.o(.constdata) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    dfixui.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    dflti.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    dmul.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    drlef.o(x$fpl$drleqf) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    drlef.o(x$fpl$drleqf) refers to dcmpin.o(.text) for __fpl_dcmp_InfNaN
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for __rt_entry_li
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for __rt_entry_main
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000C) for __rt_entry_postli_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$00000009) for __rt_entry_postsh_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$00000002) for __rt_entry_presh_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry4.o(.ARM.Collect$$rtentry$$00000004) for __rt_entry_sh
+    aeabi_idiv0_sigfpe.o(.text) refers to rt_div0.o(.text) for __rt_div0
+    dcmpin.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    dcmpin.o(.text) refers to cmpret.o(.text) for __fpl_cmpreturn
+    dcmpin.o(.text) refers to dnan2.o(.text) for __fpl_dcheck_NaN2
+    __rtentry2.o(.ARM.Collect$$rtentry$$00000008) refers to boardinit2.o(.text) for _platform_post_stackheap_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) refers to libinit.o(.ARM.Collect$$libinit$$00000000) for __rt_lib_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000B) refers to boardinit3.o(.text) for _platform_post_lib_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to main.o(i.main) for main
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to exit.o(.text) for exit
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$00000001) for .ARM.Collect$$rtentry$$00000001
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$00000008) for .ARM.Collect$$rtentry$$00000008
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for .ARM.Collect$$rtentry$$0000000A
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000B) for .ARM.Collect$$rtentry$$0000000B
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for .ARM.Collect$$rtentry$$0000000D
+    __rtentry4.o(.ARM.Collect$$rtentry$$00000004) refers to sys_stackheap_outer.o(.text) for __user_setup_stackheap
+    __rtentry4.o(.ARM.exidx) refers to __rtentry4.o(.ARM.Collect$$rtentry$$00000004) for .ARM.Collect$$rtentry$$00000004
+    rt_div0.o(.text) refers to defsig_fpe_outer.o(.text) for __rt_SIGFPE
+    cmpret.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    dnan2.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    dnan2.o(.text) refers to retnan.o(.text) for __fpl_return_NaN
+    sys_stackheap_outer.o(.text) refers to libspace.o(.text) for __user_perproc_libspace
+    sys_stackheap_outer.o(.text) refers to startup_cms32m6510.o(.text) for __user_initial_stackheap
+    sys_stackheap_outer.o(__vectab_stack_and_reset_area) refers to tempstk.o(.text) for __temporary_stack_top
+    sys_stackheap_outer.o(__vectab_stack_and_reset_area) refers to __main.o(!!!main) for __main
+    exit.o(.text) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for __rt_exit
+    defsig_fpe_outer.o(.text) refers to defsig_fpe_inner.o(.text) for __rt_SIGFPE_inner
+    defsig_fpe_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_fpe_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002E) for __rt_lib_init_alloca_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002C) for __rt_lib_init_argv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001B) for __rt_lib_init_atexit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000021) for __rt_lib_init_clock_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000032) for __rt_lib_init_cpp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000030) for __rt_lib_init_exceptions_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000002) for __rt_lib_init_fp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001F) for __rt_lib_init_fp_trap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000023) for __rt_lib_init_getenv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000A) for __rt_lib_init_heap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000011) for __rt_lib_init_lc_collate_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000013) for __rt_lib_init_lc_ctype_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000015) for __rt_lib_init_lc_monetary_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000017) for __rt_lib_init_lc_numeric_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000019) for __rt_lib_init_lc_time_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000004) for __rt_lib_init_preinit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000E) for __rt_lib_init_rand_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000033) for __rt_lib_init_return
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001D) for __rt_lib_init_signal_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000025) for __rt_lib_init_stdio_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000C) for __rt_lib_init_user_alloc_1
+    retnan.o(.text) refers (Special) to usenofp.o(x$fpl$usenofp) for __I$use$fp
+    retnan.o(.text) refers to cmpret.o(.text) for __fpl_cmpreturn
+    libspace.o(.text) refers to libspace.o(.bss) for __libspace_start
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for .ARM.Collect$$rtexit$$00000000
+    rt_raise.o(.text) refers to __raise.o(.text) for __raise
+    rt_raise.o(.text) refers to sys_exit.o(.text) for _sys_exit
+    defsig_exit.o(.text) refers to sys_exit.o(.text) for _sys_exit
+    defsig_fpe_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    libinit2.o(.ARM.Collect$$libinit$$00000010) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000012) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000014) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000016) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000018) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000026) refers to argv_veneer.o(.text) for __ARM_argv_veneer
+    libinit2.o(.ARM.Collect$$libinit$$00000027) refers to argv_veneer.o(.text) for __ARM_argv_veneer
+    sys_exit.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_exit.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    rtexit2.o(.ARM.Collect$$rtexit$$00000003) refers to libshutdown.o(.ARM.Collect$$libshutdown$$00000000) for __rt_lib_shutdown
+    rtexit2.o(.ARM.Collect$$rtexit$$00000004) refers to sys_exit.o(.text) for _sys_exit
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000001) for .ARM.Collect$$rtexit$$00000001
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for .ARM.Collect$$rtexit$$00000003
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for .ARM.Collect$$rtexit$$00000004
+    __raise.o(.text) refers to defsig.o(CL$$defsig) for __default_signal_handler
+    defsig_general.o(.text) refers to sys_wrch.o(.text) for _ttywrch
+    sys_wrch.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_wrch.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    defsig.o(CL$$defsig) refers to defsig_fpe_inner.o(.text) for __rt_SIGFPE_inner
+    defsig.o(CL$$defsig) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    _get_argv_nomalloc.o(.text) refers (Special) to hrguard.o(.text) for __heap_region$guard
+    _get_argv_nomalloc.o(.text) refers to defsig_rtmem_outer.o(.text) for __rt_SIGRTMEM
+    _get_argv_nomalloc.o(.text) refers to sys_command.o(.text) for _sys_command_string
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000002) for __rt_lib_shutdown_cpp_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000007) for __rt_lib_shutdown_fp_trap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F) for __rt_lib_shutdown_heap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000010) for __rt_lib_shutdown_return
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A) for __rt_lib_shutdown_signal_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000004) for __rt_lib_shutdown_stdio_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C) for __rt_lib_shutdown_user_alloc_1
+    sys_command.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_command.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    defsig_abrt_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtred_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtmem_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtmem_outer.o(.text) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    defsig_rtmem_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_rtmem_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    defsig_stak_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_pvfn_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_cppl_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_segv_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_other.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing main.o(.rev16_text), (4 bytes).
+    Removing main.o(.revsh_text), (4 bytes).
+    Removing demo_systick.o(.rev16_text), (4 bytes).
+    Removing demo_systick.o(.revsh_text), (4 bytes).
+    Removing demo_systick.o(i.SBSP_Config), (92 bytes).
+    Removing hal.o(.rev16_text), (4 bytes).
+    Removing hal.o(.revsh_text), (4 bytes).
+    Removing hal.o(i.HAL_BAT_GetCapacityForPack), (88 bytes).
+    Removing hal.o(i.HAL_BAT_GetCapacityForPack2), (108 bytes).
+    Removing hal.o(i.HAL_BAT_GetCapacityForVoltage), (88 bytes).
+    Removing hal.o(i.HAL_BAT_GetPackCapacity_Hysteresis), (58 bytes).
+    Removing hal.o(i.HAL_WS2812_Data_Load), (176 bytes).
+    Removing hal.o(i.HAL_WS2812_NUMS_CONFIG), (12 bytes).
+    Removing hal.o(i.HAL_WS2812_Update), (56 bytes).
+    Removing hal.o(i._Data_Transmit), (2 bytes).
+    Removing hal.o(i._HysteresisFunc), (56 bytes).
+    Removing hal.o(i._KEY_READ), (6 bytes).
+    Removing hal.o(i._RGB2COLOR), (16 bytes).
+    Removing hal.o(i._Set_Brightness_Color), (44 bytes).
+    Removing hal.o(i._Wheel_Color), (110 bytes).
+    Removing timing_delay.o(.rev16_text), (4 bytes).
+    Removing timing_delay.o(.revsh_text), (4 bytes).
+    Removing timing_delay.o(i.Timer_UserTickReset), (24 bytes).
+    Removing timing_delay.o(i.TimingTick_Get), (12 bytes).
+    Removing ual.o(.rev16_text), (4 bytes).
+    Removing ual.o(.revsh_text), (4 bytes).
+    Removing ual.o(i.ReadSysPara), (52 bytes).
+    Removing ual.o(i.SaveSysPara), (28 bytes).
+    Removing ual.o(i._Data_Transmit), (32 bytes).
+    Removing gpio.o(.rev16_text), (4 bytes).
+    Removing gpio.o(.revsh_text), (4 bytes).
+    Removing gpio.o(i.PORT_ClrBit), (24 bytes).
+    Removing gpio.o(i.PORT_GetBitValue), (34 bytes).
+    Removing gpio.o(i.PORT_SetBit), (16 bytes).
+    Removing gpio.o(i.PORT_ToggleBit), (28 bytes).
+    Removing gpio.o(i.RESTPinGpio_Set), (24 bytes).
+    Removing epwm.o(.rev16_text), (4 bytes).
+    Removing epwm.o(.revsh_text), (4 bytes).
+    Removing epwm.o(i.EPWM_AllBrakeEnable), (28 bytes).
+    Removing epwm.o(i.EPWM_ClearBrake), (32 bytes).
+    Removing epwm.o(i.EPWM_ClearBrakeIntFlag), (20 bytes).
+    Removing epwm.o(i.EPWM_ClearCountCmpIntFlag), (24 bytes).
+    Removing epwm.o(i.EPWM_ClearDownCmpIntFlag), (24 bytes).
+    Removing epwm.o(i.EPWM_ClearHallErrorIntFlag), (20 bytes).
+    Removing epwm.o(i.EPWM_ClearHallErrorState), (32 bytes).
+    Removing epwm.o(i.EPWM_ClearPeriodIntFlag), (24 bytes).
+    Removing epwm.o(i.EPWM_ClearUpCmpIntFlag), (24 bytes).
+    Removing epwm.o(i.EPWM_ConfigBrakeFilter), (44 bytes).
+    Removing epwm.o(i.EPWM_ConfigBrakeIntSum), (44 bytes).
+    Removing epwm.o(i.EPWM_ConfigBrakeMode), (40 bytes).
+    Removing epwm.o(i.EPWM_ConfigBrakeRecoverDelay), (36 bytes).
+    Removing epwm.o(i.EPWM_ConfigBrakeRecoverLoad), (40 bytes).
+    Removing epwm.o(i.EPWM_ConfigChannelAsymDuty), (56 bytes).
+    Removing epwm.o(i.EPWM_ConfigCompareTriger), (40 bytes).
+    Removing epwm.o(i.EPWM_ConfigFaultBrakeLevel), (44 bytes).
+    Removing epwm.o(i.EPWM_ConfigZeroIntSum), (44 bytes).
+    Removing epwm.o(i.EPWM_DisableBrakeInt), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableBrakeIntSum), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableChannelRemap), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableCountCmpInt), (36 bytes).
+    Removing epwm.o(i.EPWM_DisableDeadZone), (120 bytes).
+    Removing epwm.o(i.EPWM_DisableDebugSuspend), (36 bytes).
+    Removing epwm.o(i.EPWM_DisableDownCmpInt), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableFaultBrake), (24 bytes).
+    Removing epwm.o(i.EPWM_DisableHall), (32 bytes).
+    Removing epwm.o(i.EPWM_DisableHallErrorInt), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableIntAccompanyWithLoad), (36 bytes).
+    Removing epwm.o(i.EPWM_DisableMaskOutPut), (40 bytes).
+    Removing epwm.o(i.EPWM_DisableMaskPreload), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableOutput), (24 bytes).
+    Removing epwm.o(i.EPWM_DisablePeriodInt), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableSoftwareBrake), (32 bytes).
+    Removing epwm.o(i.EPWM_DisableUpCmpInt), (28 bytes).
+    Removing epwm.o(i.EPWM_DisableZeroIntSum), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableACMP0LEBrake), (40 bytes).
+    Removing epwm.o(i.EPWM_EnableACMP1LEBrake), (40 bytes).
+    Removing epwm.o(i.EPWM_EnableBrakeInt), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableBrakeIntSum), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableCountCmpInt), (36 bytes).
+    Removing epwm.o(i.EPWM_EnableDebugSuspend), (36 bytes).
+    Removing epwm.o(i.EPWM_EnableDownCmpInt), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableEXTEEBrake), (36 bytes).
+    Removing epwm.o(i.EPWM_EnableEXTLEBrake), (36 bytes).
+    Removing epwm.o(i.EPWM_EnableEventLoad), (40 bytes).
+    Removing epwm.o(i.EPWM_EnableFaultBrake), (24 bytes).
+    Removing epwm.o(i.EPWM_EnableHall), (32 bytes).
+    Removing epwm.o(i.EPWM_EnableHallErrorInt), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableIntAccompanyWithLoad), (36 bytes).
+    Removing epwm.o(i.EPWM_EnableMaskOutPut), (68 bytes).
+    Removing epwm.o(i.EPWM_EnableMaskPreload), (44 bytes).
+    Removing epwm.o(i.EPWM_EnableOneShotMode), (32 bytes).
+    Removing epwm.o(i.EPWM_EnablePeriodInt), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableReverseOutput), (36 bytes).
+    Removing epwm.o(i.EPWM_EnableSoftwareBrake), (32 bytes).
+    Removing epwm.o(i.EPWM_EnableUpCmpInt), (28 bytes).
+    Removing epwm.o(i.EPWM_EnableZeroIntSum), (28 bytes).
+    Removing epwm.o(i.EPWM_ForceStop), (16 bytes).
+    Removing epwm.o(i.EPWM_GetBrakeFlag), (20 bytes).
+    Removing epwm.o(i.EPWM_GetBrakeIntFlag), (12 bytes).
+    Removing epwm.o(i.EPWM_GetCountCmpIntFlag), (32 bytes).
+    Removing epwm.o(i.EPWM_GetDownCmpIntFlag), (32 bytes).
+    Removing epwm.o(i.EPWM_GetHallErrorIntFlag), (20 bytes).
+    Removing epwm.o(i.EPWM_GetHallState), (20 bytes).
+    Removing epwm.o(i.EPWM_GetPeriodIntFlag), (32 bytes).
+    Removing epwm.o(i.EPWM_GetUpCmpIntFlag), (32 bytes).
+    Removing epwm.o(i.EPWM_Stop), (40 bytes).
+    Removing epwm.o(i.EPWM_WriteMaskBuffer), (40 bytes).
+    Removing acmp.o(.rev16_text), (4 bytes).
+    Removing acmp.o(.revsh_text), (4 bytes).
+    Removing acmp.o(i.ACMP0_CenterAliagn_Disable), (32 bytes).
+    Removing acmp.o(i.ACMPOut_Disable), (52 bytes).
+    Removing acmp.o(i.ACMP_DisableHYS), (56 bytes).
+    Removing acmp.o(i.ACMP_DisableInt), (32 bytes).
+    Removing acmp.o(i.ACMP_EnableEventOut), (52 bytes).
+    Removing acmp.o(i.ACMP_GetResult), (44 bytes).
+    Removing acmp.o(i.ACMP_Polarity_Config), (76 bytes).
+    Removing acmp.o(i.ACMP_Stop), (52 bytes).
+    Removing adc.o(.rev16_text), (4 bytes).
+    Removing adc.o(.revsh_text), (4 bytes).
+    Removing adc.o(i.ADC_AN23Select), (44 bytes).
+    Removing adc.o(i.ADC_ClearChannelIntFlag), (32 bytes).
+    Removing adc.o(i.ADC_ClearCompareIntFlag), (28 bytes).
+    Removing adc.o(i.ADC_ConfigCompare), (112 bytes).
+    Removing adc.o(i.ADC_ConfigSampleTime), (44 bytes).
+    Removing adc.o(i.ADC_DisableChannelInt), (24 bytes).
+    Removing adc.o(i.ADC_DisableCompare), (48 bytes).
+    Removing adc.o(i.ADC_DisableCompareInt), (28 bytes).
+    Removing adc.o(i.ADC_DisableEPWMCmp0TriggerChannel), (24 bytes).
+    Removing adc.o(i.ADC_DisableEPWMCmp0TriggerDelayTime), (28 bytes).
+    Removing adc.o(i.ADC_DisableEPWMCmp1TriggerChannel), (24 bytes).
+    Removing adc.o(i.ADC_DisableEPWMCmp1TriggerDelayTime), (28 bytes).
+    Removing adc.o(i.ADC_DisableEPWMTriggerChannel), (24 bytes).
+    Removing adc.o(i.ADC_DisableHardwareTrigger), (328 bytes).
+    Removing adc.o(i.ADC_DisableSampleWait), (28 bytes).
+    Removing adc.o(i.ADC_DisableScanChannel), (24 bytes).
+    Removing adc.o(i.ADC_EnableChannelInt), (24 bytes).
+    Removing adc.o(i.ADC_EnableCharge), (48 bytes).
+    Removing adc.o(i.ADC_EnableCompare), (52 bytes).
+    Removing adc.o(i.ADC_EnableCompareInt), (28 bytes).
+    Removing adc.o(i.ADC_EnableDischarge), (44 bytes).
+    Removing adc.o(i.ADC_EnableEPWMCmp0TriggerChannel), (24 bytes).
+    Removing adc.o(i.ADC_EnableEPWMCmp0TriggerDelayTime), (28 bytes).
+    Removing adc.o(i.ADC_EnableEPWMCmp1TriggerChannel), (24 bytes).
+    Removing adc.o(i.ADC_EnableEPWMCmp1TriggerDelayTime), (28 bytes).
+    Removing adc.o(i.ADC_EnableEPWMTriggerChannel), (24 bytes).
+    Removing adc.o(i.ADC_EnableHardwareTrigger), (316 bytes).
+    Removing adc.o(i.ADC_EnableReset), (28 bytes).
+    Removing adc.o(i.ADC_EnableSampleWait), (28 bytes).
+    Removing adc.o(i.ADC_GetChannelIntFlag), (28 bytes).
+    Removing adc.o(i.ADC_GetCompareIntFlag), (12 bytes).
+    Removing adc.o(i.ADC_GetCompareResult), (40 bytes).
+    Removing adc.o(i.ADC_GetResult), (16 bytes).
+    Removing adc.o(i.ADC_SelAN22Source), (40 bytes).
+    Removing adc.o(i.ADC_SelSoftwareSwitchChannel), (36 bytes).
+    Removing adc.o(i.ADC_SetTriggerDelayTime), (24 bytes).
+    Removing adc.o(i.ADC_Stop), (28 bytes).
+    Removing pga.o(.rev16_text), (4 bytes).
+    Removing pga.o(.revsh_text), (4 bytes).
+    Removing pga.o(i.PGA0_ConfigResistorPAD), (52 bytes).
+    Removing pga.o(i.PGA_DisableOutput), (60 bytes).
+    Removing pga.o(i.PGA_EnableOutput), (92 bytes).
+    Removing pga.o(i.PGA_Stop), (84 bytes).
+    Removing ssp.o(.rev16_text), (4 bytes).
+    Removing ssp.o(.revsh_text), (4 bytes).
+    Removing ssp.o(i.SSP_ConfigClk), (28 bytes).
+    Removing ssp.o(i.SSP_ConfigRunMode), (40 bytes).
+    Removing ssp.o(i.SSP_DisableMasterAutoControlCS), (20 bytes).
+    Removing ssp.o(i.SSP_EnableMasterAutoControlCS), (20 bytes).
+    Removing ssp.o(i.SSP_EnableMasterMode), (20 bytes).
+    Removing ssp.o(i.SSP_EnableSlaveMode), (20 bytes).
+    Removing ssp.o(i.SSP_GetBusyFlag), (16 bytes).
+    Removing ssp.o(i.SSP_GetData), (12 bytes).
+    Removing ssp.o(i.SSP_GetRFFFlag), (16 bytes).
+    Removing ssp.o(i.SSP_GetRNEFlag), (16 bytes).
+    Removing ssp.o(i.SSP_GetTFEFlag), (16 bytes).
+    Removing ssp.o(i.SSP_GetTNFFlag), (16 bytes).
+    Removing ssp.o(i.SSP_MasterClearCS), (20 bytes).
+    Removing ssp.o(i.SSP_MasterSetCS), (20 bytes).
+    Removing ssp.o(i.SSP_SendData), (12 bytes).
+    Removing ssp.o(i.SSP_Start), (20 bytes).
+    Removing ssp.o(i.SSP_Stop), (20 bytes).
+    Removing cgc.o(.rev16_text), (4 bytes).
+    Removing cgc.o(.revsh_text), (4 bytes).
+    Removing cgc.o(i.CGC_HSI_CFG_AS_FCLK), (44 bytes).
+    Removing cgc.o(i.CGC_Hoco_Start), (20 bytes).
+    Removing cgc.o(i.CGC_Hoco_Stop), (20 bytes).
+    Removing cgc.o(i.CGC_LSITIMERCLK_Enable), (20 bytes).
+    Removing cgc.o(i.CGC_LSI_CFG_AS_FCLK), (40 bytes).
+    Removing cgc.o(i.CGC_LSI_Disable), (20 bytes).
+    Removing cgc.o(i.CGC_LSI_Enable), (12 bytes).
+    Removing cgc.o(i.CGC_PER0PeriphClockCmd), (32 bytes).
+    Removing cgc.o(i.CGC_PER12PeriphClockCmd), (32 bytes).
+    Removing cgc.o(i.Reset_Status_Get), (68 bytes).
+    Removing cgc.o(.data), (4 bytes).
+    Removing adcldo.o(.rev16_text), (4 bytes).
+    Removing adcldo.o(.revsh_text), (4 bytes).
+    Removing adcldo.o(i.ADCLDO_ADJFeedback), (16 bytes).
+    Removing adcldo.o(i.ADCLDO_Disable), (28 bytes).
+    Removing flash.o(.rev16_text), (4 bytes).
+    Removing flash.o(.revsh_text), (4 bytes).
+    Removing flash.o(ram_fetch_code), (548 bytes).
+    Removing system_cms32m6510.o(.rev16_text), (4 bytes).
+    Removing system_cms32m6510.o(.revsh_text), (4 bytes).
+    Removing mc_bldc_adc.o(.rev16_text), (4 bytes).
+    Removing mc_bldc_adc.o(.revsh_text), (4 bytes).
+    Removing mc_bldc_adc.o(i.GetBusVoltage), (248 bytes).
+    Removing mc_bldc_adc.o(i.GetCurrent), (192 bytes).
+    Removing mc_bldc_adc.o(i.GetNeutralPoint), (20 bytes).
+    Removing mc_bldc_adc.o(i.GetTemperature), (164 bytes).
+    Removing mc_bldc_adc.o(i.GetUserSyncAdc), (16 bytes).
+    Removing mc_bldc_adc.o(i.MC_BEMF_SetSamplePoint), (40 bytes).
+    Removing mc_bldc_adc.o(i.MC_Current_SetSamplePoint), (2 bytes).
+    Removing mc_bldc_adc.o(i.MC_User_Sync_SetSamplePoint), (2 bytes).
+    Removing mc_bldc_adc.o(i.SPI_Master_Mode), (68 bytes).
+    Removing mc_bldc_drive.o(.rev16_text), (4 bytes).
+    Removing mc_bldc_drive.o(.revsh_text), (4 bytes).
+    Removing mc_bldc_motor.o(.rev16_text), (4 bytes).
+    Removing mc_bldc_motor.o(.revsh_text), (4 bytes).
+    Removing mc_bldc_motor.o(i.Get_BLDC_Const), (12 bytes).
+    Removing mc_bldc_motor.o(i.Get_BLDC_Var), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetAutoDelay), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetBusVoltage), (16 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetCurrentMeasured), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetCurrentReference), (24 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetDutycycle), (32 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetDutycycle_cnt), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetFallingDelay), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetFastDemag), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetMeasuredrotorspeed), (16 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetMinimumOffTime), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetRisingDelay), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetSpeedKD), (20 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetSpeedKI), (20 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetSpeedKP), (20 bytes).
+    Removing mc_bldc_motor.o(i.MC_GetToggleMode), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetAutoDelay), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetBusVoltage), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetCurrentMeasured), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetDemagTime), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetDutycycle), (32 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetDutycycle_cnt), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetFallingDelay), (20 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetFastDemag), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetHeatsinkTemperature), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetMinimumOffTime), (12 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetRisingDelay), (20 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetSpeedKD), (16 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetSpeedKI), (16 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetSpeedKP), (16 bytes).
+    Removing mc_bldc_motor.o(i.MC_SetToggleMode), (12 bytes).
+    Removing mc_bldc_motor.o(i.mC_SetCurrentReference), (16 bytes).
+    Removing mc_bldc_tim.o(.rev16_text), (4 bytes).
+    Removing mc_bldc_tim.o(.revsh_text), (4 bytes).
+    Removing mc_pid_regulators.o(.rev16_text), (4 bytes).
+    Removing mc_pid_regulators.o(.revsh_text), (4 bytes).
+    Removing mc_pid_regulators.o(i.PID_Regulator), (248 bytes).
+    Removing mc_statemachine.o(.rev16_text), (4 bytes).
+    Removing mc_statemachine.o(.revsh_text), (4 bytes).
+    Removing mc_statemachine.o(i.MT_StateIsIdle), (20 bytes).
+    Removing vtimer.o(.rev16_text), (4 bytes).
+    Removing vtimer.o(.revsh_text), (4 bytes).
+
+261 unused section(s) (total 8910 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    RESET                                    0x00000000   Section      192  startup_cms32m6510.o(RESET)
+    ../clib/../cmprslib/zerorunl.c           0x00000000   Number         0  __dczerorl.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardshut.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit3.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit2.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit1.o ABSOLUTE
+    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_zi.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit2.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry2.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry4.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  aeabi_idiv0.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  aeabi_idiv0_sigfpe.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  rt_div0.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  rt_raise.o ABSOLUTE
+    ../clib/angel/scatterp.s                 0x00000000   Number         0  __scatter.o ABSOLUTE
+    ../clib/angel/startup.s                  0x00000000   Number         0  __main.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  use_no_semi.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  sys_stackheap_outer.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  indicate_semi.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  tempstk.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  libspace.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_command.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_wrch.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_exit.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  no_argv.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  _get_argv_nomalloc.o ABSOLUTE
+    ../clib/division.s                       0x00000000   Number         0  aeabi_sdiv_div0.o ABSOLUTE
+    ../clib/division.s                       0x00000000   Number         0  aeabi_sdiv.o ABSOLUTE
+    ../clib/heapalloc.c                      0x00000000   Number         0  hrguard.o ABSOLUTE
+    ../clib/heapaux.c                        0x00000000   Number         0  heapauxi.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libshutdown.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit2.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libshutdown2.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_formal.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_outer.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_general.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_pvfn_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_stak_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_cppl_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  __raise.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_segv_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtred_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_exit.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_abrt_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_other.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_formal.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_outer.o ABSOLUTE
+    ../clib/signal.s                         0x00000000   Number         0  defsig.o ABSOLUTE
+    ../clib/stdlib.c                         0x00000000   Number         0  exit.o ABSOLUTE
+    ../fplib/cfplib/cmpret.c                 0x00000000   Number         0  cmpret.o ABSOLUTE
+    ../fplib/cfplib/dcmpin.c                 0x00000000   Number         0  dcmpin.o ABSOLUTE
+    ../fplib/cfplib/ddiv.c                   0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/cfplib/dmul.c                   0x00000000   Number         0  dmul.o ABSOLUTE
+    ../fplib/cfplib/ffix.c                   0x00000000   Number         0  dfixui.o ABSOLUTE
+    ../fplib/cfplib/fflt.c                   0x00000000   Number         0  dflti.o ABSOLUTE
+    ../fplib/cfplib/fpinit.c                 0x00000000   Number         0  fpinit.o ABSOLUTE
+    ../fplib/cfplib/nan2.c                   0x00000000   Number         0  dnan2.o ABSOLUTE
+    ../fplib/cfplib/retnan.c                 0x00000000   Number         0  retnan.o ABSOLUTE
+    ../fplib/drleqf6m.s                      0x00000000   Number         0  drlef.o ABSOLUTE
+    ../fplib/usenofp.s                       0x00000000   Number         0  usenofp.o ABSOLUTE
+    ..\..\..\Device\Source\ARM\startup_CMS32M6510.s 0x00000000   Number         0  startup_cms32m6510.o ABSOLUTE
+    ..\..\..\Device\Source\system_CMS32M6510.c 0x00000000   Number         0  system_cms32m6510.o ABSOLUTE
+    ..\..\..\Driver\src\acmp.c               0x00000000   Number         0  acmp.o ABSOLUTE
+    ..\..\..\Driver\src\adc.c                0x00000000   Number         0  adc.o ABSOLUTE
+    ..\..\..\Driver\src\adcldo.c             0x00000000   Number         0  adcldo.o ABSOLUTE
+    ..\..\..\Driver\src\cgc.c                0x00000000   Number         0  cgc.o ABSOLUTE
+    ..\..\..\Driver\src\epwm.c               0x00000000   Number         0  epwm.o ABSOLUTE
+    ..\..\..\Driver\src\flash.c              0x00000000   Number         0  flash.o ABSOLUTE
+    ..\..\..\Driver\src\gpio.c               0x00000000   Number         0  gpio.o ABSOLUTE
+    ..\..\..\Driver\src\pga.c                0x00000000   Number         0  pga.o ABSOLUTE
+    ..\..\..\Driver\src\ssp.c                0x00000000   Number         0  ssp.o ABSOLUTE
+    ..\\..\\..\\Device\\Source\\system_CMS32M6510.c 0x00000000   Number         0  system_cms32m6510.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\acmp.c          0x00000000   Number         0  acmp.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\adc.c           0x00000000   Number         0  adc.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\adcldo.c        0x00000000   Number         0  adcldo.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\cgc.c           0x00000000   Number         0  cgc.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\epwm.c          0x00000000   Number         0  epwm.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\flash.c         0x00000000   Number         0  flash.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\gpio.c          0x00000000   Number         0  gpio.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\pga.c           0x00000000   Number         0  pga.o ABSOLUTE
+    ..\\..\\..\\Driver\\src\\ssp.c           0x00000000   Number         0  ssp.o ABSOLUTE
+    ..\\code\\HAL.c                          0x00000000   Number         0  hal.o ABSOLUTE
+    ..\\code\\UAL.c                          0x00000000   Number         0  ual.o ABSOLUTE
+    ..\\code\\demo_systick.c                 0x00000000   Number         0  demo_systick.o ABSOLUTE
+    ..\\code\\main.c                         0x00000000   Number         0  main.o ABSOLUTE
+    ..\\code\\timing_delay.c                 0x00000000   Number         0  timing_delay.o ABSOLUTE
+    ..\\mc_kit\\src\\MC_BLDC_ADC.c           0x00000000   Number         0  mc_bldc_adc.o ABSOLUTE
+    ..\\mc_kit\\src\\MC_BLDC_Motor.c         0x00000000   Number         0  mc_bldc_motor.o ABSOLUTE
+    ..\\mc_kit\\src\\MC_BLDC_TIM.c           0x00000000   Number         0  mc_bldc_tim.o ABSOLUTE
+    ..\\mc_kit\\src\\MC_BLDC_drive.c         0x00000000   Number         0  mc_bldc_drive.o ABSOLUTE
+    ..\\mc_kit\\src\\MC_StateMachine.c       0x00000000   Number         0  mc_statemachine.o ABSOLUTE
+    ..\\mc_kit\\src\\MC_pid_regulators.c     0x00000000   Number         0  mc_pid_regulators.o ABSOLUTE
+    ..\\mc_kit\\src\\vtimer.c                0x00000000   Number         0  vtimer.o ABSOLUTE
+    ..\code\HAL.c                            0x00000000   Number         0  hal.o ABSOLUTE
+    ..\code\UAL.c                            0x00000000   Number         0  ual.o ABSOLUTE
+    ..\code\demo_systick.c                   0x00000000   Number         0  demo_systick.o ABSOLUTE
+    ..\code\main.c                           0x00000000   Number         0  main.o ABSOLUTE
+    ..\code\timing_delay.c                   0x00000000   Number         0  timing_delay.o ABSOLUTE
+    ..\mc_kit\src\MC_BLDC_ADC.c              0x00000000   Number         0  mc_bldc_adc.o ABSOLUTE
+    ..\mc_kit\src\MC_BLDC_Motor.c            0x00000000   Number         0  mc_bldc_motor.o ABSOLUTE
+    ..\mc_kit\src\MC_BLDC_TIM.c              0x00000000   Number         0  mc_bldc_tim.o ABSOLUTE
+    ..\mc_kit\src\MC_BLDC_drive.c            0x00000000   Number         0  mc_bldc_drive.o ABSOLUTE
+    ..\mc_kit\src\MC_StateMachine.c          0x00000000   Number         0  mc_statemachine.o ABSOLUTE
+    ..\mc_kit\src\MC_pid_regulators.c        0x00000000   Number         0  mc_pid_regulators.o ABSOLUTE
+    ..\mc_kit\src\vtimer.c                   0x00000000   Number         0  vtimer.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    .ARM.__AT_0x000000C0                     0x000000c0   Section        4  system_cms32m6510.o(.ARM.__AT_0x000000C0)
+    __tagsym$$used                           0x000000c0   Number         0  system_cms32m6510.o(.ARM.__AT_0x000000C0)
+    !!!main                                  0x000000c4   Section        8  __main.o(!!!main)
+    !!!scatter                               0x000000cc   Section       60  __scatter.o(!!!scatter)
+    !!handler_zi                             0x00000108   Section       28  __scatter_zi.o(!!handler_zi)
+    .ARM.Collect$$libinit$$00000000          0x00000124   Section        2  libinit.o(.ARM.Collect$$libinit$$00000000)
+    .ARM.Collect$$libinit$$00000002          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000002)
+    .ARM.Collect$$libinit$$00000004          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000004)
+    .ARM.Collect$$libinit$$0000000A          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    .ARM.Collect$$libinit$$0000000C          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000C)
+    .ARM.Collect$$libinit$$0000000E          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000E)
+    .ARM.Collect$$libinit$$00000011          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    .ARM.Collect$$libinit$$00000013          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    .ARM.Collect$$libinit$$00000015          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    .ARM.Collect$$libinit$$00000017          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    .ARM.Collect$$libinit$$00000019          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    .ARM.Collect$$libinit$$0000001B          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    .ARM.Collect$$libinit$$0000001D          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    .ARM.Collect$$libinit$$0000001F          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    .ARM.Collect$$libinit$$00000021          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    .ARM.Collect$$libinit$$00000023          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000023)
+    .ARM.Collect$$libinit$$00000025          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000025)
+    .ARM.Collect$$libinit$$0000002C          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    .ARM.Collect$$libinit$$0000002E          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    .ARM.Collect$$libinit$$00000030          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000030)
+    .ARM.Collect$$libinit$$00000032          0x00000126   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000032)
+    .ARM.Collect$$libinit$$00000033          0x00000126   Section        2  libinit2.o(.ARM.Collect$$libinit$$00000033)
+    .ARM.Collect$$libshutdown$$00000000      0x00000128   Section        2  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    .ARM.Collect$$libshutdown$$00000002      0x0000012a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000002)
+    .ARM.Collect$$libshutdown$$00000004      0x0000012a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000004)
+    .ARM.Collect$$libshutdown$$00000007      0x0000012a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000007)
+    .ARM.Collect$$libshutdown$$0000000A      0x0000012a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A)
+    .ARM.Collect$$libshutdown$$0000000C      0x0000012a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C)
+    .ARM.Collect$$libshutdown$$0000000F      0x0000012a   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F)
+    .ARM.Collect$$libshutdown$$00000010      0x0000012a   Section        2  libshutdown2.o(.ARM.Collect$$libshutdown$$00000010)
+    .ARM.Collect$$rtentry$$00000000          0x0000012c   Section        0  __rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    .ARM.Collect$$rtentry$$00000002          0x0000012c   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    .ARM.Collect$$rtentry$$00000004          0x0000012c   Section        6  __rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    .ARM.Collect$$rtentry$$00000009          0x00000132   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    .ARM.Collect$$rtentry$$0000000A          0x00000132   Section        4  __rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    .ARM.Collect$$rtentry$$0000000C          0x00000136   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    .ARM.Collect$$rtentry$$0000000D          0x00000136   Section        8  __rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    .ARM.Collect$$rtexit$$00000000           0x0000013e   Section        2  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    .ARM.Collect$$rtexit$$00000002           0x00000140   Section        0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    .ARM.Collect$$rtexit$$00000003           0x00000140   Section        4  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    .ARM.Collect$$rtexit$$00000004           0x00000144   Section        6  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    .text                                    0x0000014c   Section       60  startup_cms32m6510.o(.text)
+    .text                                    0x00000188   Section      346  aeabi_sdiv.o(.text)
+    .text                                    0x000002e2   Section        0  heapauxi.o(.text)
+    .text                                    0x000002e8   Section       62  sys_stackheap_outer.o(.text)
+    .text                                    0x00000326   Section        0  exit.o(.text)
+    .text                                    0x00000338   Section        8  libspace.o(.text)
+    .text                                    0x00000340   Section        0  sys_exit.o(.text)
+    .text                                    0x0000034c   Section        2  use_no_semi.o(.text)
+    .text                                    0x0000034e   Section        0  indicate_semi.o(.text)
+    .text                                    0x0000034e   Section        0  __dczerorl.o(.text)
+    i.ACMP0_CenterAliagn_Enable              0x00000388   Section        0  acmp.o(i.ACMP0_CenterAliagn_Enable)
+    i.ACMPOut_Enable                         0x000003a8   Section        0  acmp.o(i.ACMPOut_Enable)
+    i.ACMP_ACMP0_Config                      0x000003dc   Section        0  mc_bldc_adc.o(i.ACMP_ACMP0_Config)
+    i.ACMP_ClearIntFlag                      0x00000470   Section        0  acmp.o(i.ACMP_ClearIntFlag)
+    i.ACMP_ConfigEventAndIntMode             0x00000484   Section        0  acmp.o(i.ACMP_ConfigEventAndIntMode)
+    i.ACMP_ConfigNegative                    0x000004c8   Section        0  acmp.o(i.ACMP_ConfigNegative)
+    i.ACMP_ConfigPositive                    0x00000514   Section        0  acmp.o(i.ACMP_ConfigPositive)
+    i.ACMP_DisableEventOut                   0x00000560   Section        0  acmp.o(i.ACMP_DisableEventOut)
+    i.ACMP_EnableHYS                         0x00000594   Section        0  acmp.o(i.ACMP_EnableHYS)
+    i.ACMP_EnableInt                         0x000005ec   Section        0  acmp.o(i.ACMP_EnableInt)
+    i.ACMP_Filter_Config                     0x0000060c   Section        0  acmp.o(i.ACMP_Filter_Config)
+    i.ACMP_GetIntFlag                        0x00000684   Section        0  acmp.o(i.ACMP_GetIntFlag)
+    i.ACMP_IRQHandler                        0x000006a0   Section        0  mc_bldc_adc.o(i.ACMP_IRQHandler)
+    i.ACMP_Start                             0x000006f8   Section        0  acmp.o(i.ACMP_Start)
+    i.ADC1_Config                            0x0000072c   Section        0  mc_bldc_adc.o(i.ADC1_Config)
+    i.ADCLDO_Enable                          0x00000794   Section        0  adcldo.o(i.ADCLDO_Enable)
+    i.ADCLDO_Init                            0x000007b0   Section        0  mc_bldc_adc.o(i.ADCLDO_Init)
+    i.ADCLDO_OutVlotageSel                   0x000007c8   Section        0  adcldo.o(i.ADCLDO_OutVlotageSel)
+    i.ADC_AppManager                         0x000007f0   Section        0  mc_bldc_adc.o(i.ADC_AppManager)
+    i.ADC_ConfigChannelSwitchMode            0x00000834   Section        0  adc.o(i.ADC_ConfigChannelSwitchMode)
+    i.ADC_ConfigRunMode                      0x0000085c   Section        0  adc.o(i.ADC_ConfigRunMode)
+    i.ADC_ConfigVREF                         0x00000894   Section        0  adc.o(i.ADC_ConfigVREF)
+    i.ADC_DisableChargeAndDischarge          0x000008b8   Section        0  adc.o(i.ADC_DisableChargeAndDischarge)
+    i.ADC_EnableScanChannel                  0x000008d8   Section        0  adc.o(i.ADC_EnableScanChannel)
+    i.ADC_Start                              0x000008f0   Section        0  adc.o(i.ADC_Start)
+    i.AlignRotor                             0x0000090c   Section        0  mc_bldc_drive.o(i.AlignRotor)
+    i.BSP_Config                             0x00000a38   Section        0  mc_bldc_adc.o(i.BSP_Config)
+    i.BootStrap                              0x00000a48   Section        0  mc_bldc_drive.o(i.BootStrap)
+    i.BrakeMotor                             0x00000a68   Section        0  mc_bldc_drive.o(i.BrakeMotor)
+    i.CGC_PER11PeriphClockCmd                0x00000aa4   Section        0  cgc.o(i.CGC_PER11PeriphClockCmd)
+    i.CGC_PER13PeriphClockCmd                0x00000ac4   Section        0  cgc.o(i.CGC_PER13PeriphClockCmd)
+    i.CLK_GetHocoFreq                        0x00000ae4   Section        0  system_cms32m6510.o(i.CLK_GetHocoFreq)
+    i.ComHandler                             0x00000b74   Section        0  mc_bldc_drive.o(i.ComHandler)
+    i.Commutate_Motor                        0x00000e38   Section        0  mc_bldc_drive.o(i.Commutate_Motor)
+    i.DelayCoefAdjust                        0x00000f00   Section        0  mc_bldc_drive.o(i.DelayCoefAdjust)
+    i.EPWM_AllBrakeDisable                   0x00000f24   Section        0  epwm.o(i.EPWM_AllBrakeDisable)
+    i.EPWM_ClearZeroIntFlag                  0x00000f40   Section        0  epwm.o(i.EPWM_ClearZeroIntFlag)
+    i.EPWM_ConfigChannelClk                  0x00000f54   Section        0  epwm.o(i.EPWM_ConfigChannelClk)
+    i.EPWM_ConfigChannelPeriod               0x00000f98   Section        0  epwm.o(i.EPWM_ConfigChannelPeriod)
+    i.EPWM_ConfigChannelSymDuty              0x00000fcc   Section        0  epwm.o(i.EPWM_ConfigChannelSymDuty)
+    i.EPWM_ConfigLoadAndIntMode              0x0000101c   Section        0  epwm.o(i.EPWM_ConfigLoadAndIntMode)
+    i.EPWM_ConfigRunMode                     0x0000105c   Section        0  epwm.o(i.EPWM_ConfigRunMode)
+    i.EPWM_DisableReverseOutput              0x00001088   Section        0  epwm.o(i.EPWM_DisableReverseOutput)
+    i.EPWM_DisableZeroInt                    0x000010ac   Section        0  epwm.o(i.EPWM_DisableZeroInt)
+    i.EPWM_EnableAutoLoadMode                0x000010c4   Section        0  epwm.o(i.EPWM_EnableAutoLoadMode)
+    i.EPWM_EnableChannelRemap                0x000010e4   Section        0  epwm.o(i.EPWM_EnableChannelRemap)
+    i.EPWM_EnableDeadZone                    0x00001124   Section        0  epwm.o(i.EPWM_EnableDeadZone)
+    i.EPWM_EnableOutput                      0x000011f4   Section        0  epwm.o(i.EPWM_EnableOutput)
+    i.EPWM_EnableZeroInt                     0x0000120c   Section        0  epwm.o(i.EPWM_EnableZeroInt)
+    i.EPWM_GetZeroIntFlag                    0x00001224   Section        0  epwm.o(i.EPWM_GetZeroIntFlag)
+    i.EPWM_IRQHandler                        0x00001240   Section        0  mc_bldc_tim.o(i.EPWM_IRQHandler)
+    i.EPWM_Start                             0x00001270   Section        0  epwm.o(i.EPWM_Start)
+    i.Enable_SampleOfBEMF                    0x00001290   Section        0  mc_bldc_adc.o(i.Enable_SampleOfBEMF)
+    i.Enable_SampleOfCurrent                 0x0000129c   Section        0  mc_bldc_adc.o(i.Enable_SampleOfCurrent)
+    i.Enable_SampleOfUserSync                0x000012a8   Section        0  mc_bldc_adc.o(i.Enable_SampleOfUserSync)
+    i.FMC_IRQHandler                         0x000012b4   Section        0  ual.o(i.FMC_IRQHandler)
+    i.GPIO_Init                              0x000012b8   Section        0  gpio.o(i.GPIO_Init)
+    i.GetStepTime                            0x00001428   Section        0  mc_bldc_adc.o(i.GetStepTime)
+    i.GetUserAsyncAdc                        0x00001464   Section        0  mc_bldc_adc.o(i.GetUserAsyncAdc)
+    i.Get_BLDC_Struct                        0x00001578   Section        0  mc_bldc_motor.o(i.Get_BLDC_Struct)
+    i.Get_Phase_State                        0x00001584   Section        0  mc_bldc_drive.o(i.Get_Phase_State)
+    i.HAL_KeyCombinationHandler              0x00001590   Section        0  hal.o(i.HAL_KeyCombinationHandler)
+    i.HAL_KeyFilter                          0x00001650   Section        0  hal.o(i.HAL_KeyFilter)
+    i.HAL_KeySingleHandler                   0x00001694   Section        0  hal.o(i.HAL_KeySingleHandler)
+    i.Init_ADC                               0x00001760   Section        0  mc_bldc_adc.o(i.Init_ADC)
+    i.Init_TIM1                              0x00001778   Section        0  mc_bldc_tim.o(i.Init_TIM1)
+    i.LVI_IRQHandler                         0x000018d0   Section        0  system_cms32m6510.o(i.LVI_IRQHandler)
+    i.MC_Drive                               0x000018ec   Section        0  mc_bldc_drive.o(i.MC_Drive)
+    i.MC_GetDelayCoef                        0x00001984   Section        0  mc_bldc_drive.o(i.MC_GetDelayCoef)
+    i.MC_GetDemagTime                        0x00001a0c   Section        0  mc_bldc_motor.o(i.MC_GetDemagTime)
+    i.MC_GetHeatsinkTemperature              0x00001a18   Section        0  mc_bldc_motor.o(i.MC_GetHeatsinkTemperature)
+    i.MC_GetSpeed                            0x00001a28   Section        0  mc_bldc_drive.o(i.MC_GetSpeed)
+    i.MC_GetTargetrotorspeed                 0x00001a58   Section        0  mc_bldc_motor.o(i.MC_GetTargetrotorspeed)
+    i.MC_SetTargetrotorspeed                 0x00001a68   Section        0  mc_bldc_motor.o(i.MC_SetTargetrotorspeed)
+    i.PGA_ConfigGain                         0x00001a74   Section        0  pga.o(i.PGA_ConfigGain)
+    i.PGA_ModeSet                            0x00001ae8   Section        0  pga.o(i.PGA_ModeSet)
+    i.PGA_PGA1_Config                        0x00001b6c   Section        0  mc_bldc_adc.o(i.PGA_PGA1_Config)
+    i.PGA_Start                              0x00001b98   Section        0  pga.o(i.PGA_Start)
+    i.PGA_VrefCtrl                           0x00001bec   Section        0  pga.o(i.PGA_VrefCtrl)
+    i.PI_Regulator                           0x00001c4c   Section        0  mc_pid_regulators.o(i.PI_Regulator)
+    i.PORT_GetBit                            0x00001d24   Section        0  gpio.o(i.PORT_GetBit)
+    i.Set_Duty                               0x00001d48   Section        0  mc_bldc_drive.o(i.Set_Duty)
+    i.Set_Phase_State                        0x00001de4   Section        0  mc_bldc_drive.o(i.Set_Phase_State)
+    i.SpeedMeasurement                       0x00001df0   Section        0  mc_bldc_adc.o(i.SpeedMeasurement)
+    i.StartMotor                             0x00001e48   Section        0  mc_bldc_drive.o(i.StartMotor)
+    i.StateMachineExec                       0x00001f20   Section        0  mc_statemachine.o(i.StateMachineExec)
+    i.StopMotor                              0x00002054   Section        0  mc_bldc_drive.o(i.StopMotor)
+    i.SysTick_Handler                        0x00002078   Section        0  demo_systick.o(i.SysTick_Handler)
+    i.SystemCoreClockUpdate                  0x00002084   Section        0  system_cms32m6510.o(i.SystemCoreClockUpdate)
+    i.SystemInit                             0x00002094   Section        0  system_cms32m6510.o(i.SystemInit)
+    i.Systick_Config                         0x00002128   Section        0  demo_systick.o(i.Systick_Config)
+    i.Timer_GetDetaVal                       0x00002180   Section        0  timing_delay.o(i.Timer_GetDetaVal)
+    i.Timer_IsOut                            0x000021a4   Section        0  timing_delay.o(i.Timer_IsOut)
+    i.Timer_Reset                            0x000021d4   Section        0  timing_delay.o(i.Timer_Reset)
+    i.TimingTick_Increment                   0x000021e0   Section        0  timing_delay.o(i.TimingTick_Increment)
+    i.UAL_StateExec                          0x000021f0   Section        0  ual.o(i.UAL_StateExec)
+    i.User_setpwm                            0x00002254   Section        0  mc_bldc_adc.o(i.User_setpwm)
+    i._KEY_READ                              0x00002274   Section        0  ual.o(i._KEY_READ)
+    i.__ARM_common_switch8                   0x000022a4   Section        0  ual.o(i.__ARM_common_switch8)
+    i.__NVIC_SetPriority                     0x000022c0   Section        0  demo_systick.o(i.__NVIC_SetPriority)
+    __NVIC_SetPriority                       0x000022c1   Thumb Code   110  demo_systick.o(i.__NVIC_SetPriority)
+    i.__NVIC_SetPriority                     0x00002338   Section        0  mc_bldc_adc.o(i.__NVIC_SetPriority)
+    __NVIC_SetPriority                       0x00002339   Thumb Code   110  mc_bldc_adc.o(i.__NVIC_SetPriority)
+    i.__NVIC_SetPriority                     0x000023b0   Section        0  mc_bldc_tim.o(i.__NVIC_SetPriority)
+    __NVIC_SetPriority                       0x000023b1   Thumb Code   110  mc_bldc_tim.o(i.__NVIC_SetPriority)
+    i.devChkHWErr                            0x00002428   Section        0  mc_bldc_drive.o(i.devChkHWErr)
+    i.devChkHWErrClr                         0x0000243c   Section        0  mc_bldc_drive.o(i.devChkHWErrClr)
+    i.devChkHWErrEnd                         0x00002448   Section        0  mc_bldc_drive.o(i.devChkHWErrEnd)
+    i.dev_driveFault                         0x0000245c   Section        0  mc_bldc_drive.o(i.dev_driveFault)
+    i.dev_driveIdle                          0x00002460   Section        0  mc_bldc_drive.o(i.dev_driveIdle)
+    i.dev_driveInit                          0x0000246c   Section        0  mc_bldc_drive.o(i.dev_driveInit)
+    i.dev_driveRun                           0x000024e4   Section        0  mc_bldc_drive.o(i.dev_driveRun)
+    i.dev_driveStartUp                       0x00002518   Section        0  mc_bldc_drive.o(i.dev_driveStartUp)
+    i.dev_driveStartUpInit                   0x000025f0   Section        0  mc_bldc_drive.o(i.dev_driveStartUpInit)
+    i.dev_driveStop                          0x00002670   Section        0  mc_bldc_drive.o(i.dev_driveStop)
+    i.dev_driveUpdate                        0x000026b8   Section        0  mc_bldc_drive.o(i.dev_driveUpdate)
+    i.dev_driveWait                          0x000026e0   Section        0  mc_bldc_drive.o(i.dev_driveWait)
+    i.main                                   0x0000272c   Section        0  main.o(i.main)
+    i.sm_fault                               0x00002740   Section        0  mc_statemachine.o(i.sm_fault)
+    i.sm_faultover                           0x00002784   Section        0  mc_statemachine.o(i.sm_faultover)
+    i.sm_idle                                0x000027b4   Section        0  mc_statemachine.o(i.sm_idle)
+    i.sm_reset                               0x000027f0   Section        0  mc_statemachine.o(i.sm_reset)
+    i.sm_run                                 0x00002808   Section        0  mc_statemachine.o(i.sm_run)
+    i.sm_start                               0x0000287c   Section        0  mc_statemachine.o(i.sm_start)
+    i.sm_startinit                           0x000028dc   Section        0  mc_statemachine.o(i.sm_startinit)
+    i.sm_stop                                0x0000293c   Section        0  mc_statemachine.o(i.sm_stop)
+    i.sm_wait                                0x00002970   Section        0  mc_statemachine.o(i.sm_wait)
+    i.vtimer_ConfigTimer                     0x000029a4   Section        0  vtimer.o(i.vtimer_ConfigTimer)
+    i.vtimer_HandlerOfUpdate                 0x000029b8   Section        0  vtimer.o(i.vtimer_HandlerOfUpdate)
+    i.vtimer_IsElapsed                       0x00002a00   Section        0  vtimer.o(i.vtimer_IsElapsed)
+    i.vtimer_KillTimer                       0x00002a18   Section        0  vtimer.o(i.vtimer_KillTimer)
+    i.vtimer_init                            0x00002a2c   Section        0  vtimer.o(i.vtimer_init)
+    .constdata                               0x00002a4c   Section      272  mc_bldc_drive.o(.constdata)
+    .constdata                               0x00002b5c   Section       60  mc_bldc_motor.o(.constdata)
+    sPID_SPEED_Const                         0x00002b5c   Data          24  mc_bldc_motor.o(.constdata)
+    sPID_SPEED                               0x00002b74   Data           8  mc_bldc_motor.o(.constdata)
+    sBLDC_Const                              0x00002b7c   Data          16  mc_bldc_motor.o(.constdata)
+    sBLDC_Struct                             0x00002b8c   Data           8  mc_bldc_motor.o(.constdata)
+    pBLDC_Struct                             0x00002b94   Data           4  mc_bldc_motor.o(.constdata)
+    .data                                    0x20000000   Section       33  hal.o(.data)
+    WS2812_NUMS                              0x20000000   Data           1  hal.o(.data)
+    KPF                                      0x20000001   Data           8  hal.o(.data)
+    kpval                                    0x20000009   Data           8  hal.o(.data)
+    kpLval                                   0x20000011   Data           8  hal.o(.data)
+    k_op_cnt                                 0x20000019   Data           8  hal.o(.data)
+    .data                                    0x20000024   Section        4  timing_delay.o(.data)
+    .data                                    0x20000028   Section       47  ual.o(.data)
+    Timer                                    0x20000030   Data           4  ual.o(.data)
+    Timer_temp                               0x20000034   Data           4  ual.o(.data)
+    Timer_chg                                0x20000038   Data           4  ual.o(.data)
+    Timer_cap                                0x2000003c   Data           4  ual.o(.data)
+    Timer_Over                               0x20000040   Data           4  ual.o(.data)
+    Timer_lock                               0x20000044   Data           4  ual.o(.data)
+    Timer_wheel                              0x20000048   Data           4  ual.o(.data)
+    Timer_cap_Interval                       0x2000004c   Data           4  ual.o(.data)
+    sys_flg                                  0x20000050   Data           1  ual.o(.data)
+    lock_bled_en                             0x20000051   Data           1  ual.o(.data)
+    pwm_val                                  0x20000052   Data           1  ual.o(.data)
+    brightness                               0x20000053   Data           1  ual.o(.data)
+    WheelPos                                 0x20000054   Data           1  ual.o(.data)
+    batcap_t                                 0x20000055   Data           1  ual.o(.data)
+    delay                                    0x20000056   Data           1  ual.o(.data)
+    .data                                    0x20000058   Section       12  system_cms32m6510.o(.data)
+    .data                                    0x20000064   Section      240  mc_bldc_adc.o(.data)
+    LastVal_16                               0x20000148   Data           4  mc_bldc_adc.o(.data)
+    LastVal_8                                0x2000014c   Data           4  mc_bldc_adc.o(.data)
+    LastVal_8                                0x20000150   Data           4  mc_bldc_adc.o(.data)
+    .data                                    0x20000154   Section       21  mc_bldc_drive.o(.data)
+    st_tim                                   0x20000168   Data           1  mc_bldc_drive.o(.data)
+    .data                                    0x2000016c   Section       40  mc_bldc_motor.o(.data)
+    sBLDC_Var                                0x2000016c   Data          24  mc_bldc_motor.o(.data)
+    sPID_SPEED_Var                           0x20000184   Data          16  mc_bldc_motor.o(.data)
+    .data                                    0x20000194   Section        4  mc_statemachine.o(.data)
+    bState                                   0x20000194   Data           1  mc_statemachine.o(.data)
+    FaultingState                            0x20000195   Data           1  mc_statemachine.o(.data)
+    Cur_Dir                                  0x20000196   Data           1  mc_statemachine.o(.data)
+    st_fault                                 0x20000197   Data           1  mc_statemachine.o(.data)
+    .bss                                     0x20000198   Section     1048  hal.o(.bss)
+    WS2812_BUFFER                            0x20000198   Data         960  hal.o(.bss)
+    KTimer_Valid                             0x20000558   Data          32  hal.o(.bss)
+    KTimer_Debounce                          0x20000578   Data          32  hal.o(.bss)
+    buf                                      0x20000598   Data          24  hal.o(.bss)
+    .bss                                     0x200005b0   Section      146  mc_bldc_drive.o(.bss)
+    .bss                                     0x20000644   Section       88  vtimer.o(.bss)
+    sVtimer                                  0x20000644   Data          88  vtimer.o(.bss)
+    .bss                                     0x2000069c   Section       96  libspace.o(.bss)
+    HEAP                                     0x20000700   Section      256  startup_cms32m6510.o(HEAP)
+    Heap_Mem                                 0x20000700   Data         256  startup_cms32m6510.o(HEAP)
+    STACK                                    0x20000800   Section     1024  startup_cms32m6510.o(STACK)
+    Stack_Mem                                0x20000800   Data        1024  startup_cms32m6510.o(STACK)
+    __initial_sp                             0x20000c00   Data           0  startup_cms32m6510.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv3M$S$PE$A:L22$X:L11$S22$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$ROPI$EBA8$UX$STANDARDLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    __Vectors                                0x00000000   Data           4  startup_cms32m6510.o(RESET)
+    __ARM_exceptions_init                     - Undefined Weak Reference
+    __alloca_initialize                       - Undefined Weak Reference
+    __arm_preinit_                            - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __rt_locale                               - Undefined Weak Reference
+    __sigvec_lookup                           - Undefined Weak Reference
+    _atexit_init                              - Undefined Weak Reference
+    _call_atexit_fns                          - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _fp_trap_init                             - Undefined Weak Reference
+    _fp_trap_shutdown                         - Undefined Weak Reference
+    _get_lc_collate                           - Undefined Weak Reference
+    _get_lc_ctype                             - Undefined Weak Reference
+    _get_lc_monetary                          - Undefined Weak Reference
+    _get_lc_numeric                           - Undefined Weak Reference
+    _get_lc_time                              - Undefined Weak Reference
+    _getenv_init                              - Undefined Weak Reference
+    _handle_redirection                       - Undefined Weak Reference
+    _init_alloc                               - Undefined Weak Reference
+    _init_user_alloc                          - Undefined Weak Reference
+    _initio                                   - Undefined Weak Reference
+    _rand_init                                - Undefined Weak Reference
+    _signal_finish                            - Undefined Weak Reference
+    _signal_init                              - Undefined Weak Reference
+    _terminate_alloc                          - Undefined Weak Reference
+    _terminate_user_alloc                     - Undefined Weak Reference
+    _terminateio                              - Undefined Weak Reference
+    user_opt_data                            0x000000c0   Data           4  system_cms32m6510.o(.ARM.__AT_0x000000C0)
+    __main                                   0x000000c5   Thumb Code     8  __main.o(!!!main)
+    __scatterload                            0x000000cd   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_rt2                        0x000000cd   Thumb Code    52  __scatter.o(!!!scatter)
+    __scatterload_rt2_thumb_only             0x000000cd   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_null                       0x000000dd   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_zeroinit                   0x00000109   Thumb Code    28  __scatter_zi.o(!!handler_zi)
+    __rt_lib_init                            0x00000125   Thumb Code     0  libinit.o(.ARM.Collect$$libinit$$00000000)
+    __rt_lib_init_alloca_1                   0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    __rt_lib_init_argv_1                     0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    __rt_lib_init_atexit_1                   0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    __rt_lib_init_clock_1                    0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    __rt_lib_init_cpp_1                      0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000032)
+    __rt_lib_init_exceptions_1               0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000030)
+    __rt_lib_init_fp_1                       0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000002)
+    __rt_lib_init_fp_trap_1                  0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    __rt_lib_init_getenv_1                   0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000023)
+    __rt_lib_init_heap_1                     0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    __rt_lib_init_lc_collate_1               0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    __rt_lib_init_lc_ctype_1                 0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    __rt_lib_init_lc_monetary_1              0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    __rt_lib_init_lc_numeric_1               0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    __rt_lib_init_lc_time_1                  0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    __rt_lib_init_preinit_1                  0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000004)
+    __rt_lib_init_rand_1                     0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000E)
+    __rt_lib_init_return                     0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000033)
+    __rt_lib_init_signal_1                   0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    __rt_lib_init_stdio_1                    0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000025)
+    __rt_lib_init_user_alloc_1               0x00000127   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000C)
+    __rt_lib_shutdown                        0x00000129   Thumb Code     0  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    __rt_lib_shutdown_cpp_1                  0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000002)
+    __rt_lib_shutdown_fp_trap_1              0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000007)
+    __rt_lib_shutdown_heap_1                 0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F)
+    __rt_lib_shutdown_return                 0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000010)
+    __rt_lib_shutdown_signal_1               0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A)
+    __rt_lib_shutdown_stdio_1                0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000004)
+    __rt_lib_shutdown_user_alloc_1           0x0000012b   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C)
+    __rt_entry                               0x0000012d   Thumb Code     0  __rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    __rt_entry_presh_1                       0x0000012d   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    __rt_entry_sh                            0x0000012d   Thumb Code     0  __rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    __rt_entry_li                            0x00000133   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    __rt_entry_postsh_1                      0x00000133   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    __rt_entry_main                          0x00000137   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    __rt_entry_postli_1                      0x00000137   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    __rt_exit                                0x0000013f   Thumb Code     0  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    __rt_exit_ls                             0x00000141   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    __rt_exit_prels_1                        0x00000141   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    __rt_exit_exit                           0x00000145   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    Reset_Handler                            0x0000014d   Thumb Code     8  startup_cms32m6510.o(.text)
+    NMI_Handler                              0x00000155   Thumb Code     2  startup_cms32m6510.o(.text)
+    HardFault_Handler                        0x00000157   Thumb Code     2  startup_cms32m6510.o(.text)
+    SVC_Handler                              0x00000159   Thumb Code     2  startup_cms32m6510.o(.text)
+    PendSV_Handler                           0x0000015b   Thumb Code     2  startup_cms32m6510.o(.text)
+    Reserved_IRQHandler                      0x0000015f   Thumb Code     2  startup_cms32m6510.o(.text)
+    ADC_IRQHandler                           0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    CCP_IRQHandler                           0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    I2C0_IRQHandler                          0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    INTP0_IRQHandler                         0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    INTP1_IRQHandler                         0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    INTP2_IRQHandler                         0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    INTP3_IRQHandler                         0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    LSITIMER_IRQHandler                      0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    SSP0_IRQHandler                          0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TIMER0_IRQHandler                        0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TIMER1_IRQHandler                        0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TM00_IRQHandler                          0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TM01H_IRQHandler                         0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TM01_IRQHandler                          0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TM02_IRQHandler                          0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    TM03_IRQHandler                          0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    UART0_IRQHandler                         0x00000161   Thumb Code     0  startup_cms32m6510.o(.text)
+    __user_initial_stackheap                 0x00000165   Thumb Code     0  startup_cms32m6510.o(.text)
+    __aeabi_uidiv                            0x00000189   Thumb Code     0  aeabi_sdiv.o(.text)
+    __aeabi_uidivmod                         0x00000189   Thumb Code    20  aeabi_sdiv.o(.text)
+    __aeabi_idiv                             0x0000019d   Thumb Code     0  aeabi_sdiv.o(.text)
+    __aeabi_idivmod                          0x0000019d   Thumb Code   326  aeabi_sdiv.o(.text)
+    __use_two_region_memory                  0x000002e3   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_escrow$2region                 0x000002e5   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_expand$2region                 0x000002e7   Thumb Code     2  heapauxi.o(.text)
+    __user_setup_stackheap                   0x000002e9   Thumb Code    62  sys_stackheap_outer.o(.text)
+    exit                                     0x00000327   Thumb Code    16  exit.o(.text)
+    __user_libspace                          0x00000339   Thumb Code     8  libspace.o(.text)
+    __user_perproc_libspace                  0x00000339   Thumb Code     0  libspace.o(.text)
+    __user_perthread_libspace                0x00000339   Thumb Code     0  libspace.o(.text)
+    _sys_exit                                0x00000341   Thumb Code     8  sys_exit.o(.text)
+    __I$use$semihosting                      0x0000034d   Thumb Code     0  use_no_semi.o(.text)
+    __use_no_semihosting_swi                 0x0000034d   Thumb Code     2  use_no_semi.o(.text)
+    __decompress                             0x0000034f   Thumb Code     0  __dczerorl.o(.text)
+    __decompress0                            0x0000034f   Thumb Code    58  __dczerorl.o(.text)
+    __semihosting_library_function           0x0000034f   Thumb Code     0  indicate_semi.o(.text)
+    ACMP0_CenterAliagn_Enable                0x00000389   Thumb Code    26  acmp.o(i.ACMP0_CenterAliagn_Enable)
+    ACMPOut_Enable                           0x000003a9   Thumb Code    48  acmp.o(i.ACMPOut_Enable)
+    ACMP_ACMP0_Config                        0x000003dd   Thumb Code   142  mc_bldc_adc.o(i.ACMP_ACMP0_Config)
+    ACMP_ClearIntFlag                        0x00000471   Thumb Code    16  acmp.o(i.ACMP_ClearIntFlag)
+    ACMP_ConfigEventAndIntMode               0x00000485   Thumb Code    64  acmp.o(i.ACMP_ConfigEventAndIntMode)
+    ACMP_ConfigNegative                      0x000004c9   Thumb Code    70  acmp.o(i.ACMP_ConfigNegative)
+    ACMP_ConfigPositive                      0x00000515   Thumb Code    70  acmp.o(i.ACMP_ConfigPositive)
+    ACMP_DisableEventOut                     0x00000561   Thumb Code    46  acmp.o(i.ACMP_DisableEventOut)
+    ACMP_EnableHYS                           0x00000595   Thumb Code    84  acmp.o(i.ACMP_EnableHYS)
+    ACMP_EnableInt                           0x000005ed   Thumb Code    26  acmp.o(i.ACMP_EnableInt)
+    ACMP_Filter_Config                       0x0000060d   Thumb Code   114  acmp.o(i.ACMP_Filter_Config)
+    ACMP_GetIntFlag                          0x00000685   Thumb Code    24  acmp.o(i.ACMP_GetIntFlag)
+    ACMP_IRQHandler                          0x000006a1   Thumb Code    80  mc_bldc_adc.o(i.ACMP_IRQHandler)
+    ACMP_Start                               0x000006f9   Thumb Code    48  acmp.o(i.ACMP_Start)
+    ADC1_Config                              0x0000072d   Thumb Code    90  mc_bldc_adc.o(i.ADC1_Config)
+    ADCLDO_Enable                            0x00000795   Thumb Code    24  adcldo.o(i.ADCLDO_Enable)
+    ADCLDO_Init                              0x000007b1   Thumb Code    22  mc_bldc_adc.o(i.ADCLDO_Init)
+    ADCLDO_OutVlotageSel                     0x000007c9   Thumb Code    36  adcldo.o(i.ADCLDO_OutVlotageSel)
+    ADC_AppManager                           0x000007f1   Thumb Code    60  mc_bldc_adc.o(i.ADC_AppManager)
+    ADC_ConfigChannelSwitchMode              0x00000835   Thumb Code    34  adc.o(i.ADC_ConfigChannelSwitchMode)
+    ADC_ConfigRunMode                        0x0000085d   Thumb Code    46  adc.o(i.ADC_ConfigRunMode)
+    ADC_ConfigVREF                           0x00000895   Thumb Code    32  adc.o(i.ADC_ConfigVREF)
+    ADC_DisableChargeAndDischarge            0x000008b9   Thumb Code    26  adc.o(i.ADC_DisableChargeAndDischarge)
+    ADC_EnableScanChannel                    0x000008d9   Thumb Code    20  adc.o(i.ADC_EnableScanChannel)
+    ADC_Start                                0x000008f1   Thumb Code    24  adc.o(i.ADC_Start)
+    AlignRotor                               0x0000090d   Thumb Code   274  mc_bldc_drive.o(i.AlignRotor)
+    BSP_Config                               0x00000a39   Thumb Code    14  mc_bldc_adc.o(i.BSP_Config)
+    BootStrap                                0x00000a49   Thumb Code    24  mc_bldc_drive.o(i.BootStrap)
+    BrakeMotor                               0x00000a69   Thumb Code    50  mc_bldc_drive.o(i.BrakeMotor)
+    CGC_PER11PeriphClockCmd                  0x00000aa5   Thumb Code    28  cgc.o(i.CGC_PER11PeriphClockCmd)
+    CGC_PER13PeriphClockCmd                  0x00000ac5   Thumb Code    28  cgc.o(i.CGC_PER13PeriphClockCmd)
+    CLK_GetHocoFreq                          0x00000ae5   Thumb Code    92  system_cms32m6510.o(i.CLK_GetHocoFreq)
+    ComHandler                               0x00000b75   Thumb Code   686  mc_bldc_drive.o(i.ComHandler)
+    Commutate_Motor                          0x00000e39   Thumb Code   188  mc_bldc_drive.o(i.Commutate_Motor)
+    DelayCoefAdjust                          0x00000f01   Thumb Code    26  mc_bldc_drive.o(i.DelayCoefAdjust)
+    EPWM_AllBrakeDisable                     0x00000f25   Thumb Code    22  epwm.o(i.EPWM_AllBrakeDisable)
+    EPWM_ClearZeroIntFlag                    0x00000f41   Thumb Code    16  epwm.o(i.EPWM_ClearZeroIntFlag)
+    EPWM_ConfigChannelClk                    0x00000f55   Thumb Code    60  epwm.o(i.EPWM_ConfigChannelClk)
+    EPWM_ConfigChannelPeriod                 0x00000f99   Thumb Code    48  epwm.o(i.EPWM_ConfigChannelPeriod)
+    EPWM_ConfigChannelSymDuty                0x00000fcd   Thumb Code    74  epwm.o(i.EPWM_ConfigChannelSymDuty)
+    EPWM_ConfigLoadAndIntMode                0x0000101d   Thumb Code    58  epwm.o(i.EPWM_ConfigLoadAndIntMode)
+    EPWM_ConfigRunMode                       0x0000105d   Thumb Code    40  epwm.o(i.EPWM_ConfigRunMode)
+    EPWM_DisableReverseOutput                0x00001089   Thumb Code    30  epwm.o(i.EPWM_DisableReverseOutput)
+    EPWM_DisableZeroInt                      0x000010ad   Thumb Code    20  epwm.o(i.EPWM_DisableZeroInt)
+    EPWM_EnableAutoLoadMode                  0x000010c5   Thumb Code    28  epwm.o(i.EPWM_EnableAutoLoadMode)
+    EPWM_EnableChannelRemap                  0x000010e5   Thumb Code    58  epwm.o(i.EPWM_EnableChannelRemap)
+    EPWM_EnableDeadZone                      0x00001125   Thumb Code   194  epwm.o(i.EPWM_EnableDeadZone)
+    EPWM_EnableOutput                        0x000011f5   Thumb Code    20  epwm.o(i.EPWM_EnableOutput)
+    EPWM_EnableZeroInt                       0x0000120d   Thumb Code    20  epwm.o(i.EPWM_EnableZeroInt)
+    EPWM_GetZeroIntFlag                      0x00001225   Thumb Code    24  epwm.o(i.EPWM_GetZeroIntFlag)
+    EPWM_IRQHandler                          0x00001241   Thumb Code    44  mc_bldc_tim.o(i.EPWM_IRQHandler)
+    EPWM_Start                               0x00001271   Thumb Code    28  epwm.o(i.EPWM_Start)
+    Enable_SampleOfBEMF                      0x00001291   Thumb Code     8  mc_bldc_adc.o(i.Enable_SampleOfBEMF)
+    Enable_SampleOfCurrent                   0x0000129d   Thumb Code     8  mc_bldc_adc.o(i.Enable_SampleOfCurrent)
+    Enable_SampleOfUserSync                  0x000012a9   Thumb Code     8  mc_bldc_adc.o(i.Enable_SampleOfUserSync)
+    FMC_IRQHandler                           0x000012b5   Thumb Code     2  ual.o(i.FMC_IRQHandler)
+    GPIO_Init                                0x000012b9   Thumb Code   364  gpio.o(i.GPIO_Init)
+    GetStepTime                              0x00001429   Thumb Code    56  mc_bldc_adc.o(i.GetStepTime)
+    GetUserAsyncAdc                          0x00001465   Thumb Code   258  mc_bldc_adc.o(i.GetUserAsyncAdc)
+    Get_BLDC_Struct                          0x00001579   Thumb Code     6  mc_bldc_motor.o(i.Get_BLDC_Struct)
+    Get_Phase_State                          0x00001585   Thumb Code     6  mc_bldc_drive.o(i.Get_Phase_State)
+    HAL_KeyCombinationHandler                0x00001591   Thumb Code   182  hal.o(i.HAL_KeyCombinationHandler)
+    HAL_KeyFilter                            0x00001651   Thumb Code    62  hal.o(i.HAL_KeyFilter)
+    HAL_KeySingleHandler                     0x00001695   Thumb Code   186  hal.o(i.HAL_KeySingleHandler)
+    Init_ADC                                 0x00001761   Thumb Code    24  mc_bldc_adc.o(i.Init_ADC)
+    Init_TIM1                                0x00001779   Thumb Code   328  mc_bldc_tim.o(i.Init_TIM1)
+    LVI_IRQHandler                           0x000018d1   Thumb Code    22  system_cms32m6510.o(i.LVI_IRQHandler)
+    MC_Drive                                 0x000018ed   Thumb Code   144  mc_bldc_drive.o(i.MC_Drive)
+    MC_GetDelayCoef                          0x00001985   Thumb Code   120  mc_bldc_drive.o(i.MC_GetDelayCoef)
+    MC_GetDemagTime                          0x00001a0d   Thumb Code     8  mc_bldc_motor.o(i.MC_GetDemagTime)
+    MC_GetHeatsinkTemperature                0x00001a19   Thumb Code    10  mc_bldc_motor.o(i.MC_GetHeatsinkTemperature)
+    MC_GetSpeed                              0x00001a29   Thumb Code    38  mc_bldc_drive.o(i.MC_GetSpeed)
+    MC_GetTargetrotorspeed                   0x00001a59   Thumb Code    10  mc_bldc_motor.o(i.MC_GetTargetrotorspeed)
+    MC_SetTargetrotorspeed                   0x00001a69   Thumb Code     8  mc_bldc_motor.o(i.MC_SetTargetrotorspeed)
+    PGA_ConfigGain                           0x00001a75   Thumb Code   110  pga.o(i.PGA_ConfigGain)
+    PGA_ModeSet                              0x00001ae9   Thumb Code   128  pga.o(i.PGA_ModeSet)
+    PGA_PGA1_Config                          0x00001b6d   Thumb Code    42  mc_bldc_adc.o(i.PGA_PGA1_Config)
+    PGA_Start                                0x00001b99   Thumb Code    80  pga.o(i.PGA_Start)
+    PGA_VrefCtrl                             0x00001bed   Thumb Code    90  pga.o(i.PGA_VrefCtrl)
+    PI_Regulator                             0x00001c4d   Thumb Code   210  mc_pid_regulators.o(i.PI_Regulator)
+    PORT_GetBit                              0x00001d25   Thumb Code    26  gpio.o(i.PORT_GetBit)
+    Set_Duty                                 0x00001d49   Thumb Code   146  mc_bldc_drive.o(i.Set_Duty)
+    Set_Phase_State                          0x00001de5   Thumb Code     6  mc_bldc_drive.o(i.Set_Phase_State)
+    SpeedMeasurement                         0x00001df1   Thumb Code    78  mc_bldc_adc.o(i.SpeedMeasurement)
+    StartMotor                               0x00001e49   Thumb Code   196  mc_bldc_drive.o(i.StartMotor)
+    StateMachineExec                         0x00001f21   Thumb Code   304  mc_statemachine.o(i.StateMachineExec)
+    StopMotor                                0x00002055   Thumb Code    30  mc_bldc_drive.o(i.StopMotor)
+    SysTick_Handler                          0x00002079   Thumb Code    12  demo_systick.o(i.SysTick_Handler)
+    SystemCoreClockUpdate                    0x00002085   Thumb Code    12  system_cms32m6510.o(i.SystemCoreClockUpdate)
+    SystemInit                               0x00002095   Thumb Code   114  system_cms32m6510.o(i.SystemInit)
+    Systick_Config                           0x00002129   Thumb Code    74  demo_systick.o(i.Systick_Config)
+    Timer_GetDetaVal                         0x00002181   Thumb Code    32  timing_delay.o(i.Timer_GetDetaVal)
+    Timer_IsOut                              0x000021a5   Thumb Code    42  timing_delay.o(i.Timer_IsOut)
+    Timer_Reset                              0x000021d5   Thumb Code     8  timing_delay.o(i.Timer_Reset)
+    TimingTick_Increment                     0x000021e1   Thumb Code    12  timing_delay.o(i.TimingTick_Increment)
+    UAL_StateExec                            0x000021f1   Thumb Code    90  ual.o(i.UAL_StateExec)
+    User_setpwm                              0x00002255   Thumb Code    26  mc_bldc_adc.o(i.User_setpwm)
+    _KEY_READ                                0x00002275   Thumb Code    48  ual.o(i._KEY_READ)
+    __ARM_common_switch8                     0x000022a5   Thumb Code    28  ual.o(i.__ARM_common_switch8)
+    devChkHWErr                              0x00002429   Thumb Code    16  mc_bldc_drive.o(i.devChkHWErr)
+    devChkHWErrClr                           0x0000243d   Thumb Code     8  mc_bldc_drive.o(i.devChkHWErrClr)
+    devChkHWErrEnd                           0x00002449   Thumb Code    16  mc_bldc_drive.o(i.devChkHWErrEnd)
+    dev_driveFault                           0x0000245d   Thumb Code     4  mc_bldc_drive.o(i.dev_driveFault)
+    dev_driveIdle                            0x00002461   Thumb Code     8  mc_bldc_drive.o(i.dev_driveIdle)
+    dev_driveInit                            0x0000246d   Thumb Code   108  mc_bldc_drive.o(i.dev_driveInit)
+    dev_driveRun                             0x000024e5   Thumb Code    48  mc_bldc_drive.o(i.dev_driveRun)
+    dev_driveStartUp                         0x00002519   Thumb Code   208  mc_bldc_drive.o(i.dev_driveStartUp)
+    dev_driveStartUpInit                     0x000025f1   Thumb Code    98  mc_bldc_drive.o(i.dev_driveStartUpInit)
+    dev_driveStop                            0x00002671   Thumb Code    64  mc_bldc_drive.o(i.dev_driveStop)
+    dev_driveUpdate                          0x000026b9   Thumb Code    30  mc_bldc_drive.o(i.dev_driveUpdate)
+    dev_driveWait                            0x000026e1   Thumb Code    64  mc_bldc_drive.o(i.dev_driveWait)
+    main                                     0x0000272d   Thumb Code    20  main.o(i.main)
+    sm_fault                                 0x00002741   Thumb Code    58  mc_statemachine.o(i.sm_fault)
+    sm_faultover                             0x00002785   Thumb Code    44  mc_statemachine.o(i.sm_faultover)
+    sm_idle                                  0x000027b5   Thumb Code    56  mc_statemachine.o(i.sm_idle)
+    sm_reset                                 0x000027f1   Thumb Code    20  mc_statemachine.o(i.sm_reset)
+    sm_run                                   0x00002809   Thumb Code   104  mc_statemachine.o(i.sm_run)
+    sm_start                                 0x0000287d   Thumb Code    86  mc_statemachine.o(i.sm_start)
+    sm_startinit                             0x000028dd   Thumb Code    88  mc_statemachine.o(i.sm_startinit)
+    sm_stop                                  0x0000293d   Thumb Code    48  mc_statemachine.o(i.sm_stop)
+    sm_wait                                  0x00002971   Thumb Code    48  mc_statemachine.o(i.sm_wait)
+    vtimer_ConfigTimer                       0x000029a5   Thumb Code    16  vtimer.o(i.vtimer_ConfigTimer)
+    vtimer_HandlerOfUpdate                   0x000029b9   Thumb Code    66  vtimer.o(i.vtimer_HandlerOfUpdate)
+    vtimer_IsElapsed                         0x00002a01   Thumb Code    20  vtimer.o(i.vtimer_IsElapsed)
+    vtimer_KillTimer                         0x00002a19   Thumb Code    16  vtimer.o(i.vtimer_KillTimer)
+    vtimer_init                              0x00002a2d   Thumb Code    28  vtimer.o(i.vtimer_init)
+    PhaseSteps_CW                            0x00002a4c   Data          24  mc_bldc_drive.o(.constdata)
+    PhaseSteps_CCW                           0x00002a64   Data          24  mc_bldc_drive.o(.constdata)
+    BEMFSteps_CW                             0x00002a7c   Data          48  mc_bldc_drive.o(.constdata)
+    BEMFSteps_CCW                            0x00002aac   Data          48  mc_bldc_drive.o(.constdata)
+    RAMP_TABLE                               0x00002adc   Data         128  mc_bldc_drive.o(.constdata)
+    Region$$Table$$Base                      0x00002b98   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x00002bb8   Number         0  anon$$obj.o(Region$$Table)
+    TimingTick                               0x20000024   Data           4  timing_delay.o(.data)
+    SPara                                    0x20000028   Data           3  ual.o(.data)
+    MT_PWM_TABLE                             0x2000002b   Data           4  ual.o(.data)
+    SystemCoreClock                          0x20000058   Data           4  system_cms32m6510.o(.data)
+    SystemAPBClock                           0x2000005c   Data           4  system_cms32m6510.o(.data)
+    CyclesPerUs                              0x20000060   Data           4  system_cms32m6510.o(.data)
+    hDutyCntTh                               0x20000064   Data           2  mc_bldc_adc.o(.data)
+    UserSetPWM                               0x20000066   Data           2  mc_bldc_adc.o(.data)
+    cur_offset                               0x20000068   Data           2  mc_bldc_adc.o(.data)
+    RT_Table                                 0x2000006a   Data         220  mc_bldc_adc.o(.data)
+    ACMP_Attr                                0x20000154   Data           4  mc_bldc_drive.o(.data)
+    Acce_Attr                                0x20000158   Data           6  mc_bldc_drive.o(.data)
+    PhaseSteps                               0x20000160   Data           4  mc_bldc_drive.o(.data)
+    BEMFSteps                                0x20000164   Data           4  mc_bldc_drive.o(.data)
+    MC_Attr                                  0x200005b0   Data         124  mc_bldc_drive.o(.bss)
+    ADC_Attr                                 0x2000062c   Data          22  mc_bldc_drive.o(.bss)
+    __libspace_start                         0x2000069c   Data          96  libspace.o(.bss)
+    __temporary_stack_top$libspace           0x200006fc   Data           0  libspace.o(.bss)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x000000c5
+
+  Load Region LR_IROM1 (Base: 0x00000000, Size: 0x00002d50, Max: 0x00010000, ABSOLUTE, COMPRESSED[0x00002ccc])
+
+    Execution Region ER_IROM1 (Exec base: 0x00000000, Load base: 0x00000000, Size: 0x00002bb8, Max: 0x00010000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00000000   0x00000000   0x000000c0   Data   RO         1748    RESET               startup_cms32m6510.o
+    0x000000c0   0x000000c0   0x00000004   Data   RO         1704    .ARM.__AT_0x000000C0  system_cms32m6510.o
+    0x000000c4   0x000000c4   0x00000008   Code   RO         2568  * !!!main             c_p.l(__main.o)
+    0x000000cc   0x000000cc   0x0000003c   Code   RO         2759    !!!scatter          c_p.l(__scatter.o)
+    0x00000108   0x00000108   0x0000001c   Code   RO         2761    !!handler_zi        c_p.l(__scatter_zi.o)
+    0x00000124   0x00000124   0x00000002   Code   RO         2624    .ARM.Collect$$libinit$$00000000  c_p.l(libinit.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2640    .ARM.Collect$$libinit$$00000002  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2642    .ARM.Collect$$libinit$$00000004  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2645    .ARM.Collect$$libinit$$0000000A  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2647    .ARM.Collect$$libinit$$0000000C  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2649    .ARM.Collect$$libinit$$0000000E  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2652    .ARM.Collect$$libinit$$00000011  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2654    .ARM.Collect$$libinit$$00000013  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2656    .ARM.Collect$$libinit$$00000015  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2658    .ARM.Collect$$libinit$$00000017  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2660    .ARM.Collect$$libinit$$00000019  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2662    .ARM.Collect$$libinit$$0000001B  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2664    .ARM.Collect$$libinit$$0000001D  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2666    .ARM.Collect$$libinit$$0000001F  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2668    .ARM.Collect$$libinit$$00000021  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2670    .ARM.Collect$$libinit$$00000023  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2672    .ARM.Collect$$libinit$$00000025  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2676    .ARM.Collect$$libinit$$0000002C  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2678    .ARM.Collect$$libinit$$0000002E  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2680    .ARM.Collect$$libinit$$00000030  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000000   Code   RO         2682    .ARM.Collect$$libinit$$00000032  c_p.l(libinit2.o)
+    0x00000126   0x00000126   0x00000002   Code   RO         2683    .ARM.Collect$$libinit$$00000033  c_p.l(libinit2.o)
+    0x00000128   0x00000128   0x00000002   Code   RO         2714    .ARM.Collect$$libshutdown$$00000000  c_p.l(libshutdown.o)
+    0x0000012a   0x0000012a   0x00000000   Code   RO         2740    .ARM.Collect$$libshutdown$$00000002  c_p.l(libshutdown2.o)
+    0x0000012a   0x0000012a   0x00000000   Code   RO         2742    .ARM.Collect$$libshutdown$$00000004  c_p.l(libshutdown2.o)
+    0x0000012a   0x0000012a   0x00000000   Code   RO         2745    .ARM.Collect$$libshutdown$$00000007  c_p.l(libshutdown2.o)
+    0x0000012a   0x0000012a   0x00000000   Code   RO         2748    .ARM.Collect$$libshutdown$$0000000A  c_p.l(libshutdown2.o)
+    0x0000012a   0x0000012a   0x00000000   Code   RO         2750    .ARM.Collect$$libshutdown$$0000000C  c_p.l(libshutdown2.o)
+    0x0000012a   0x0000012a   0x00000000   Code   RO         2753    .ARM.Collect$$libshutdown$$0000000F  c_p.l(libshutdown2.o)
+    0x0000012a   0x0000012a   0x00000002   Code   RO         2754    .ARM.Collect$$libshutdown$$00000010  c_p.l(libshutdown2.o)
+    0x0000012c   0x0000012c   0x00000000   Code   RO         2581    .ARM.Collect$$rtentry$$00000000  c_p.l(__rtentry.o)
+    0x0000012c   0x0000012c   0x00000000   Code   RO         2590    .ARM.Collect$$rtentry$$00000002  c_p.l(__rtentry2.o)
+    0x0000012c   0x0000012c   0x00000006   Code   RO         2602    .ARM.Collect$$rtentry$$00000004  c_p.l(__rtentry4.o)
+    0x00000132   0x00000132   0x00000000   Code   RO         2592    .ARM.Collect$$rtentry$$00000009  c_p.l(__rtentry2.o)
+    0x00000132   0x00000132   0x00000004   Code   RO         2593    .ARM.Collect$$rtentry$$0000000A  c_p.l(__rtentry2.o)
+    0x00000136   0x00000136   0x00000000   Code   RO         2595    .ARM.Collect$$rtentry$$0000000C  c_p.l(__rtentry2.o)
+    0x00000136   0x00000136   0x00000008   Code   RO         2596    .ARM.Collect$$rtentry$$0000000D  c_p.l(__rtentry2.o)
+    0x0000013e   0x0000013e   0x00000002   Code   RO         2631    .ARM.Collect$$rtexit$$00000000  c_p.l(rtexit.o)
+    0x00000140   0x00000140   0x00000000   Code   RO         2687    .ARM.Collect$$rtexit$$00000002  c_p.l(rtexit2.o)
+    0x00000140   0x00000140   0x00000004   Code   RO         2688    .ARM.Collect$$rtexit$$00000003  c_p.l(rtexit2.o)
+    0x00000144   0x00000144   0x00000006   Code   RO         2689    .ARM.Collect$$rtexit$$00000004  c_p.l(rtexit2.o)
+    0x0000014a   0x0000014a   0x00000002   PAD
+    0x0000014c   0x0000014c   0x0000003c   Code   RO         1749    .text               startup_cms32m6510.o
+    0x00000188   0x00000188   0x0000015a   Code   RO         2562    .text               c_p.l(aeabi_sdiv.o)
+    0x000002e2   0x000002e2   0x00000006   Code   RO         2566    .text               c_p.l(heapauxi.o)
+    0x000002e8   0x000002e8   0x0000003e   Code   RO         2610    .text               c_p.l(sys_stackheap_outer.o)
+    0x00000326   0x00000326   0x00000010   Code   RO         2613    .text               c_p.l(exit.o)
+    0x00000336   0x00000336   0x00000002   PAD
+    0x00000338   0x00000338   0x00000008   Code   RO         2627    .text               c_p.l(libspace.o)
+    0x00000340   0x00000340   0x0000000c   Code   RO         2684    .text               c_p.l(sys_exit.o)
+    0x0000034c   0x0000034c   0x00000002   Code   RO         2703    .text               c_p.l(use_no_semi.o)
+    0x0000034e   0x0000034e   0x00000000   Code   RO         2705    .text               c_p.l(indicate_semi.o)
+    0x0000034e   0x0000034e   0x0000003a   Code   RO         2757    .text               c_p.l(__dczerorl.o)
+    0x00000388   0x00000388   0x00000020   Code   RO          967    i.ACMP0_CenterAliagn_Enable  acmp.o
+    0x000003a8   0x000003a8   0x00000034   Code   RO          969    i.ACMPOut_Enable    acmp.o
+    0x000003dc   0x000003dc   0x00000094   Code   RO         1755    i.ACMP_ACMP0_Config  mc_bldc_adc.o
+    0x00000470   0x00000470   0x00000014   Code   RO          970    i.ACMP_ClearIntFlag  acmp.o
+    0x00000484   0x00000484   0x00000044   Code   RO          971    i.ACMP_ConfigEventAndIntMode  acmp.o
+    0x000004c8   0x000004c8   0x0000004c   Code   RO          972    i.ACMP_ConfigNegative  acmp.o
+    0x00000514   0x00000514   0x0000004c   Code   RO          973    i.ACMP_ConfigPositive  acmp.o
+    0x00000560   0x00000560   0x00000034   Code   RO          974    i.ACMP_DisableEventOut  acmp.o
+    0x00000594   0x00000594   0x00000058   Code   RO          978    i.ACMP_EnableHYS    acmp.o
+    0x000005ec   0x000005ec   0x00000020   Code   RO          979    i.ACMP_EnableInt    acmp.o
+    0x0000060c   0x0000060c   0x00000078   Code   RO          980    i.ACMP_Filter_Config  acmp.o
+    0x00000684   0x00000684   0x0000001c   Code   RO          981    i.ACMP_GetIntFlag   acmp.o
+    0x000006a0   0x000006a0   0x00000058   Code   RO         1756    i.ACMP_IRQHandler   mc_bldc_adc.o
+    0x000006f8   0x000006f8   0x00000034   Code   RO          984    i.ACMP_Start        acmp.o
+    0x0000072c   0x0000072c   0x00000068   Code   RO         1757    i.ADC1_Config       mc_bldc_adc.o
+    0x00000794   0x00000794   0x0000001c   Code   RO         1644    i.ADCLDO_Enable     adcldo.o
+    0x000007b0   0x000007b0   0x00000016   Code   RO         1758    i.ADCLDO_Init       mc_bldc_adc.o
+    0x000007c6   0x000007c6   0x00000002   PAD
+    0x000007c8   0x000007c8   0x00000028   Code   RO         1645    i.ADCLDO_OutVlotageSel  adcldo.o
+    0x000007f0   0x000007f0   0x00000044   Code   RO         1759    i.ADC_AppManager    mc_bldc_adc.o
+    0x00000834   0x00000834   0x00000028   Code   RO         1103    i.ADC_ConfigChannelSwitchMode  adc.o
+    0x0000085c   0x0000085c   0x00000038   Code   RO         1105    i.ADC_ConfigRunMode  adc.o
+    0x00000894   0x00000894   0x00000024   Code   RO         1107    i.ADC_ConfigVREF    adc.o
+    0x000008b8   0x000008b8   0x00000020   Code   RO         1109    i.ADC_DisableChargeAndDischarge  adc.o
+    0x000008d8   0x000008d8   0x00000018   Code   RO         1133    i.ADC_EnableScanChannel  adc.o
+    0x000008f0   0x000008f0   0x0000001c   Code   RO         1141    i.ADC_Start         adc.o
+    0x0000090c   0x0000090c   0x0000012c   Code   RO         1948    i.AlignRotor        mc_bldc_drive.o
+    0x00000a38   0x00000a38   0x0000000e   Code   RO         1760    i.BSP_Config        mc_bldc_adc.o
+    0x00000a46   0x00000a46   0x00000002   PAD
+    0x00000a48   0x00000a48   0x00000020   Code   RO         1949    i.BootStrap         mc_bldc_drive.o
+    0x00000a68   0x00000a68   0x0000003c   Code   RO         1950    i.BrakeMotor        mc_bldc_drive.o
+    0x00000aa4   0x00000aa4   0x00000020   Code   RO         1558    i.CGC_PER11PeriphClockCmd  cgc.o
+    0x00000ac4   0x00000ac4   0x00000020   Code   RO         1560    i.CGC_PER13PeriphClockCmd  cgc.o
+    0x00000ae4   0x00000ae4   0x00000090   Code   RO         1700    i.CLK_GetHocoFreq   system_cms32m6510.o
+    0x00000b74   0x00000b74   0x000002c4   Code   RO         1951    i.ComHandler        mc_bldc_drive.o
+    0x00000e38   0x00000e38   0x000000c8   Code   RO         1952    i.Commutate_Motor   mc_bldc_drive.o
+    0x00000f00   0x00000f00   0x00000024   Code   RO         1953    i.DelayCoefAdjust   mc_bldc_drive.o
+    0x00000f24   0x00000f24   0x0000001c   Code   RO          442    i.EPWM_AllBrakeDisable  epwm.o
+    0x00000f40   0x00000f40   0x00000014   Code   RO          452    i.EPWM_ClearZeroIntFlag  epwm.o
+    0x00000f54   0x00000f54   0x00000044   Code   RO          459    i.EPWM_ConfigChannelClk  epwm.o
+    0x00000f98   0x00000f98   0x00000034   Code   RO          460    i.EPWM_ConfigChannelPeriod  epwm.o
+    0x00000fcc   0x00000fcc   0x00000050   Code   RO          461    i.EPWM_ConfigChannelSymDuty  epwm.o
+    0x0000101c   0x0000101c   0x00000040   Code   RO          464    i.EPWM_ConfigLoadAndIntMode  epwm.o
+    0x0000105c   0x0000105c   0x0000002c   Code   RO          465    i.EPWM_ConfigRunMode  epwm.o
+    0x00001088   0x00001088   0x00000024   Code   RO          482    i.EPWM_DisableReverseOutput  epwm.o
+    0x000010ac   0x000010ac   0x00000018   Code   RO          485    i.EPWM_DisableZeroInt  epwm.o
+    0x000010c4   0x000010c4   0x00000020   Code   RO          489    i.EPWM_EnableAutoLoadMode  epwm.o
+    0x000010e4   0x000010e4   0x00000040   Code   RO          492    i.EPWM_EnableChannelRemap  epwm.o
+    0x00001124   0x00001124   0x000000d0   Code   RO          494    i.EPWM_EnableDeadZone  epwm.o
+    0x000011f4   0x000011f4   0x00000018   Code   RO          507    i.EPWM_EnableOutput  epwm.o
+    0x0000120c   0x0000120c   0x00000018   Code   RO          512    i.EPWM_EnableZeroInt  epwm.o
+    0x00001224   0x00001224   0x0000001c   Code   RO          523    i.EPWM_GetZeroIntFlag  epwm.o
+    0x00001240   0x00001240   0x00000030   Code   RO         2374    i.EPWM_IRQHandler   mc_bldc_tim.o
+    0x00001270   0x00001270   0x00000020   Code   RO          524    i.EPWM_Start        epwm.o
+    0x00001290   0x00001290   0x0000000c   Code   RO         1761    i.Enable_SampleOfBEMF  mc_bldc_adc.o
+    0x0000129c   0x0000129c   0x0000000c   Code   RO         1762    i.Enable_SampleOfCurrent  mc_bldc_adc.o
+    0x000012a8   0x000012a8   0x0000000c   Code   RO         1763    i.Enable_SampleOfUserSync  mc_bldc_adc.o
+    0x000012b4   0x000012b4   0x00000002   Code   RO          328    i.FMC_IRQHandler    ual.o
+    0x000012b6   0x000012b6   0x00000002   PAD
+    0x000012b8   0x000012b8   0x00000170   Code   RO          386    i.GPIO_Init         gpio.o
+    0x00001428   0x00001428   0x0000003c   Code   RO         1767    i.GetStepTime       mc_bldc_adc.o
+    0x00001464   0x00001464   0x00000114   Code   RO         1769    i.GetUserAsyncAdc   mc_bldc_adc.o
+    0x00001578   0x00001578   0x0000000c   Code   RO         2130    i.Get_BLDC_Struct   mc_bldc_motor.o
+    0x00001584   0x00001584   0x0000000c   Code   RO         1954    i.Get_Phase_State   mc_bldc_drive.o
+    0x00001590   0x00001590   0x000000c0   Code   RO          163    i.HAL_KeyCombinationHandler  hal.o
+    0x00001650   0x00001650   0x00000044   Code   RO          164    i.HAL_KeyFilter     hal.o
+    0x00001694   0x00001694   0x000000cc   Code   RO          165    i.HAL_KeySingleHandler  hal.o
+    0x00001760   0x00001760   0x00000018   Code   RO         1771    i.Init_ADC          mc_bldc_adc.o
+    0x00001778   0x00001778   0x00000158   Code   RO         2375    i.Init_TIM1         mc_bldc_tim.o
+    0x000018d0   0x000018d0   0x0000001c   Code   RO         1701    i.LVI_IRQHandler    system_cms32m6510.o
+    0x000018ec   0x000018ec   0x00000098   Code   RO         1955    i.MC_Drive          mc_bldc_drive.o
+    0x00001984   0x00001984   0x00000088   Code   RO         1956    i.MC_GetDelayCoef   mc_bldc_drive.o
+    0x00001a0c   0x00001a0c   0x0000000c   Code   RO         2136    i.MC_GetDemagTime   mc_bldc_motor.o
+    0x00001a18   0x00001a18   0x00000010   Code   RO         2141    i.MC_GetHeatsinkTemperature  mc_bldc_motor.o
+    0x00001a28   0x00001a28   0x00000030   Code   RO         1957    i.MC_GetSpeed       mc_bldc_drive.o
+    0x00001a58   0x00001a58   0x00000010   Code   RO         2148    i.MC_GetTargetrotorspeed  mc_bldc_motor.o
+    0x00001a68   0x00001a68   0x0000000c   Code   RO         2164    i.MC_SetTargetrotorspeed  mc_bldc_motor.o
+    0x00001a74   0x00001a74   0x00000074   Code   RO         1373    i.PGA_ConfigGain    pga.o
+    0x00001ae8   0x00001ae8   0x00000084   Code   RO         1376    i.PGA_ModeSet       pga.o
+    0x00001b6c   0x00001b6c   0x0000002a   Code   RO         1775    i.PGA_PGA1_Config   mc_bldc_adc.o
+    0x00001b96   0x00001b96   0x00000002   PAD
+    0x00001b98   0x00001b98   0x00000054   Code   RO         1377    i.PGA_Start         pga.o
+    0x00001bec   0x00001bec   0x00000060   Code   RO         1379    i.PGA_VrefCtrl      pga.o
+    0x00001c4c   0x00001c4c   0x000000d8   Code   RO         2409    i.PI_Regulator      mc_pid_regulators.o
+    0x00001d24   0x00001d24   0x00000024   Code   RO          388    i.PORT_GetBit       gpio.o
+    0x00001d48   0x00001d48   0x0000009c   Code   RO         1958    i.Set_Duty          mc_bldc_drive.o
+    0x00001de4   0x00001de4   0x0000000c   Code   RO         1959    i.Set_Phase_State   mc_bldc_drive.o
+    0x00001df0   0x00001df0   0x00000058   Code   RO         1777    i.SpeedMeasurement  mc_bldc_adc.o
+    0x00001e48   0x00001e48   0x000000d8   Code   RO         1960    i.StartMotor        mc_bldc_drive.o
+    0x00001f20   0x00001f20   0x00000134   Code   RO         2435    i.StateMachineExec  mc_statemachine.o
+    0x00002054   0x00002054   0x00000024   Code   RO         1961    i.StopMotor         mc_bldc_drive.o
+    0x00002078   0x00002078   0x0000000c   Code   RO          117    i.SysTick_Handler   demo_systick.o
+    0x00002084   0x00002084   0x00000010   Code   RO         1702    i.SystemCoreClockUpdate  system_cms32m6510.o
+    0x00002094   0x00002094   0x00000094   Code   RO         1703    i.SystemInit        system_cms32m6510.o
+    0x00002128   0x00002128   0x00000058   Code   RO          118    i.Systick_Config    demo_systick.o
+    0x00002180   0x00002180   0x00000024   Code   RO          275    i.Timer_GetDetaVal  timing_delay.o
+    0x000021a4   0x000021a4   0x00000030   Code   RO          276    i.Timer_IsOut       timing_delay.o
+    0x000021d4   0x000021d4   0x0000000c   Code   RO          277    i.Timer_Reset       timing_delay.o
+    0x000021e0   0x000021e0   0x00000010   Code   RO          280    i.TimingTick_Increment  timing_delay.o
+    0x000021f0   0x000021f0   0x00000064   Code   RO          331    i.UAL_StateExec     ual.o
+    0x00002254   0x00002254   0x00000020   Code   RO         1778    i.User_setpwm       mc_bldc_adc.o
+    0x00002274   0x00002274   0x00000030   Code   RO          333    i._KEY_READ         ual.o
+    0x000022a4   0x000022a4   0x0000001c   Code   RO          376    i.__ARM_common_switch8  ual.o
+    0x000022c0   0x000022c0   0x00000078   Code   RO          119    i.__NVIC_SetPriority  demo_systick.o
+    0x00002338   0x00002338   0x00000078   Code   RO         1779    i.__NVIC_SetPriority  mc_bldc_adc.o
+    0x000023b0   0x000023b0   0x00000078   Code   RO         2376    i.__NVIC_SetPriority  mc_bldc_tim.o
+    0x00002428   0x00002428   0x00000014   Code   RO         1962    i.devChkHWErr       mc_bldc_drive.o
+    0x0000243c   0x0000243c   0x0000000c   Code   RO         1963    i.devChkHWErrClr    mc_bldc_drive.o
+    0x00002448   0x00002448   0x00000014   Code   RO         1964    i.devChkHWErrEnd    mc_bldc_drive.o
+    0x0000245c   0x0000245c   0x00000004   Code   RO         1965    i.dev_driveFault    mc_bldc_drive.o
+    0x00002460   0x00002460   0x0000000c   Code   RO         1966    i.dev_driveIdle     mc_bldc_drive.o
+    0x0000246c   0x0000246c   0x00000078   Code   RO         1967    i.dev_driveInit     mc_bldc_drive.o
+    0x000024e4   0x000024e4   0x00000034   Code   RO         1968    i.dev_driveRun      mc_bldc_drive.o
+    0x00002518   0x00002518   0x000000d8   Code   RO         1969    i.dev_driveStartUp  mc_bldc_drive.o
+    0x000025f0   0x000025f0   0x00000080   Code   RO         1970    i.dev_driveStartUpInit  mc_bldc_drive.o
+    0x00002670   0x00002670   0x00000048   Code   RO         1971    i.dev_driveStop     mc_bldc_drive.o
+    0x000026b8   0x000026b8   0x00000028   Code   RO         1972    i.dev_driveUpdate   mc_bldc_drive.o
+    0x000026e0   0x000026e0   0x0000004c   Code   RO         1973    i.dev_driveWait     mc_bldc_drive.o
+    0x0000272c   0x0000272c   0x00000014   Code   RO            3    i.main              main.o
+    0x00002740   0x00002740   0x00000044   Code   RO         2436    i.sm_fault          mc_statemachine.o
+    0x00002784   0x00002784   0x00000030   Code   RO         2437    i.sm_faultover      mc_statemachine.o
+    0x000027b4   0x000027b4   0x0000003c   Code   RO         2438    i.sm_idle           mc_statemachine.o
+    0x000027f0   0x000027f0   0x00000018   Code   RO         2439    i.sm_reset          mc_statemachine.o
+    0x00002808   0x00002808   0x00000074   Code   RO         2440    i.sm_run            mc_statemachine.o
+    0x0000287c   0x0000287c   0x00000060   Code   RO         2441    i.sm_start          mc_statemachine.o
+    0x000028dc   0x000028dc   0x00000060   Code   RO         2442    i.sm_startinit      mc_statemachine.o
+    0x0000293c   0x0000293c   0x00000034   Code   RO         2443    i.sm_stop           mc_statemachine.o
+    0x00002970   0x00002970   0x00000034   Code   RO         2444    i.sm_wait           mc_statemachine.o
+    0x000029a4   0x000029a4   0x00000014   Code   RO         2516    i.vtimer_ConfigTimer  vtimer.o
+    0x000029b8   0x000029b8   0x00000048   Code   RO         2517    i.vtimer_HandlerOfUpdate  vtimer.o
+    0x00002a00   0x00002a00   0x00000018   Code   RO         2518    i.vtimer_IsElapsed  vtimer.o
+    0x00002a18   0x00002a18   0x00000014   Code   RO         2519    i.vtimer_KillTimer  vtimer.o
+    0x00002a2c   0x00002a2c   0x00000020   Code   RO         2520    i.vtimer_init       vtimer.o
+    0x00002a4c   0x00002a4c   0x00000110   Data   RO         1975    .constdata          mc_bldc_drive.o
+    0x00002b5c   0x00002b5c   0x0000003c   Data   RO         2167    .constdata          mc_bldc_motor.o
+    0x00002b98   0x00002b98   0x00000020   Data   RO         2755    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x00002bb8, Size: 0x00000c00, Max: 0x00002000, ABSOLUTE, COMPRESSED[0x00000114])
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   COMPRESSED   0x00000021   Data   RW          176    .data               hal.o
+    0x20000021   COMPRESSED   0x00000003   PAD
+    0x20000024   COMPRESSED   0x00000004   Data   RW          281    .data               timing_delay.o
+    0x20000028   COMPRESSED   0x0000002f   Data   RW          334    .data               ual.o
+    0x20000057   COMPRESSED   0x00000001   PAD
+    0x20000058   COMPRESSED   0x0000000c   Data   RW         1705    .data               system_cms32m6510.o
+    0x20000064   COMPRESSED   0x000000f0   Data   RW         1780    .data               mc_bldc_adc.o
+    0x20000154   COMPRESSED   0x00000015   Data   RW         1976    .data               mc_bldc_drive.o
+    0x20000169   COMPRESSED   0x00000003   PAD
+    0x2000016c   COMPRESSED   0x00000028   Data   RW         2168    .data               mc_bldc_motor.o
+    0x20000194   COMPRESSED   0x00000004   Data   RW         2445    .data               mc_statemachine.o
+    0x20000198        -       0x00000418   Zero   RW          175    .bss                hal.o
+    0x200005b0        -       0x00000092   Zero   RW         1974    .bss                mc_bldc_drive.o
+    0x20000642   COMPRESSED   0x00000002   PAD
+    0x20000644        -       0x00000058   Zero   RW         2521    .bss                vtimer.o
+    0x2000069c        -       0x00000060   Zero   RW         2628    .bss                c_p.l(libspace.o)
+    0x200006fc   COMPRESSED   0x00000004   PAD
+    0x20000700        -       0x00000100   Zero   RW         1747    HEAP                startup_cms32m6510.o
+    0x20000800        -       0x00000400   Zero   RW         1746    STACK               startup_cms32m6510.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       696         60          0          0          0       6127   acmp.o
+       216         34          0          0          0       2883   adc.o
+        68          8          0          0          0        923   adcldo.o
+        64          8          0          0          0       1040   cgc.o
+       220         24          0          0          0       9347   demo_systick.o
+       828         88          0          0          0       7975   epwm.o
+       404         24          0          0          0       1266   gpio.o
+       464         34          0         33       1048       3529   hal.o
+        20          0          0          0          0      68919   main.o
+      1122         96          0        240          0      23269   mc_bldc_adc.o
+      2876        278        272         21        146      22017   mc_bldc_drive.o
+        68         26         60         40          0       4114   mc_bldc_motor.o
+       512         30          0          0          0       8930   mc_bldc_tim.o
+       216          6          0          0          0        911   mc_pid_regulators.o
+       920         76          0          4          0       7133   mc_statemachine.o
+       428         20          0          0          0       2290   pga.o
+        60         28        192          0       1280        700   startup_cms32m6510.o
+       336        112          4         12          0      10699   system_cms32m6510.o
+       112         18          0          4          0       2591   timing_delay.o
+       178         22          0         47          0       2566   ual.o
+       168         22          0          0         88       3042   vtimer.o
+
+    ----------------------------------------------------------------------
+      9984       1014        560        408       2564     190271   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+         8          0          0          7          2          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+        58          0          0          0          0          0   __dczerorl.o
+         8          0          0          0          0         68   __main.o
+         0          0          0          0          0          0   __rtentry.o
+        12          0          0          0          0          0   __rtentry2.o
+         6          0          0          0          0          0   __rtentry4.o
+        60          8          0          0          0          0   __scatter.o
+        28          0          0          0          0          0   __scatter_zi.o
+       346          0          0          0          0         92   aeabi_sdiv.o
+        16          0          0          0          0         68   exit.o
+         6          0          0          0          0        136   heapauxi.o
+         0          0          0          0          0          0   indicate_semi.o
+         2          0          0          0          0          0   libinit.o
+         2          0          0          0          0          0   libinit2.o
+         2          0          0          0          0          0   libshutdown.o
+         2          0          0          0          0          0   libshutdown2.o
+         8          4          0          0         96         68   libspace.o
+         2          0          0          0          0          0   rtexit.o
+        10          0          0          0          0          0   rtexit2.o
+        12          4          0          0          0         60   sys_exit.o
+        62          0          0          0          0         80   sys_stackheap_outer.o
+         2          0          0          0          0         68   use_no_semi.o
+
+    ----------------------------------------------------------------------
+       648         16          0          0        100        640   Library Totals
+         4          0          0          0          4          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       644         16          0          0         96        640   c_p.l
+
+    ----------------------------------------------------------------------
+       648         16          0          0        100        640   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     10632       1030        560        408       2664     185271   Grand Totals
+     10632       1030        560        276       2664     185271   ELF Image Totals (compressed)
+     10632       1030        560        276          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                11192 (  10.93kB)
+    Total RW  Size (RW Data + ZI Data)              3072 (   3.00kB)
+    Total ROM Size (Code + RO Data + RW Data)      11468 (  11.20kB)
+
+==============================================================================
+

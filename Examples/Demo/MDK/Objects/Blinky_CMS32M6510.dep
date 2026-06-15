@@ -1,0 +1,499 @@
+Dependencies for Project 'Blinky', Target 'CMS32M6510': (DO NOT MODIFY !)
+F (..\code\main.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\code\demo_systick.h)(0x6A0D6EE9)
+I (..\code\timing_delay.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\MC_RunStateMachine.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_drive_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PowerStageParameter.h)(0x6A2F7A68)
+I (..\mc_kit\param\MC_ControlStageParameter.h)(0x6A0D6EE9)
+I (..\code\UAL.h)(0x6A0D6EE9)
+F (..\code\demo_systick.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\demo_systick.o --omf_browse .\objects\demo_systick.crf --depend .\objects\demo_systick.d)
+I (..\code\demo_systick.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\code\timing_delay.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\vtimer.h)(0x6A0D6EE9)
+F (..\code\HAL.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\hal.o --omf_browse .\objects\hal.crf --depend .\objects\hal.d)
+I (..\code\HAL.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\code\timing_delay.h)(0x6A0D6EE9)
+F (..\code\timing_delay.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\timing_delay.o --omf_browse .\objects\timing_delay.crf --depend .\objects\timing_delay.d)
+I (..\code\timing_delay.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+F (..\code\UAL.c)(0x6A2F7A68)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\ual.o --omf_browse .\objects\ual.crf --depend .\objects\ual.d)
+I (..\code\HAL.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\code\UAL.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\mc_type.h)(0x6A0D6EE9)
+I (..\code\timing_delay.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\gpio.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\epwm.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\epwm.o --omf_browse .\objects\epwm.crf --depend .\objects\epwm.d)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\acmp.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\acmp.o --omf_browse .\objects\acmp.crf --depend .\objects\acmp.d)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\adc.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\pga.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\pga.o --omf_browse .\objects\pga.crf --depend .\objects\pga.d)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\ssp.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\ssp.o --omf_browse .\objects\ssp.crf --depend .\objects\ssp.d)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\cgc.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\cgc.o --omf_browse .\objects\cgc.crf --depend .\objects\cgc.d)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\adcldo.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\adcldo.o --omf_browse .\objects\adcldo.crf --depend .\objects\adcldo.d)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+F (..\..\..\Driver\src\flash.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\flash.o --omf_browse .\objects\flash.crf --depend .\objects\flash.d)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+F (..\..\..\Device\Source\system_CMS32M6510.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\system_cms32m6510.o --omf_browse .\objects\system_cms32m6510.crf --depend .\objects\system_cms32m6510.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+F (..\..\..\Device\Source\ARM\startup_CMS32M6510.s)(0x6A0D6EE9)(--cpu Cortex-M0+ -g --apcs=interwork -I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include--pd "__UVISION_VERSION SETA 526" --pd "_RTE_ SETA 1"--list .\listings\startup_cms32m6510.lst --xref -o .\objects\startup_cms32m6510.o --depend .\objects\startup_cms32m6510.d)
+F (..\mc_kit\src\MC_BLDC_ADC.c)(0x6A2F9DB8)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\mc_bldc_adc.o --omf_browse .\objects\mc_bldc_adc.crf --depend .\objects\mc_bldc_adc.d)
+I (..\mc_kit\inc\MC_drive_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\MC_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PowerStageParameter.h)(0x6A2F7A68)
+I (..\mc_kit\param\MC_ControlStageParameter.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PlatformParameter_bldc.h)(0x6A2F97CC)
+I (..\mc_kit\inc\vtimer.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_timers_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_motor_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_MotorParameter_bldc.h)(0x6A2F9633)
+I (..\mc_kit\param\MC_DriveParameter_bldc.h)(0x6A2F9E90)
+I (..\mc_kit\param\MC_bldc_tyep_config.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_Faults.h)(0x6A0D6EE9)
+F (..\mc_kit\src\MC_BLDC_drive.c)(0x6A2F9DD0)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\mc_bldc_drive.o --omf_browse .\objects\mc_bldc_drive.crf --depend .\objects\mc_bldc_drive.d)
+I (..\mc_kit\inc\MC_drive_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\MC_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PowerStageParameter.h)(0x6A2F7A68)
+I (..\mc_kit\param\MC_ControlStageParameter.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PlatformParameter_bldc.h)(0x6A2F97CC)
+I (..\mc_kit\inc\MC_Faults.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\vtimer.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_timers_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_motor_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_MotorParameter_bldc.h)(0x6A2F9633)
+I (..\mc_kit\param\MC_DriveParameter_bldc.h)(0x6A2F9E90)
+I (..\mc_kit\param\MC_bldc_tyep_config.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_HallParameter.h)(0x6A0D6EE9)
+F (..\mc_kit\src\MC_BLDC_Motor.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\mc_bldc_motor.o --omf_browse .\objects\mc_bldc_motor.crf --depend .\objects\mc_bldc_motor.d)
+I (..\mc_kit\inc\MC_motor_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_MotorParameter_bldc.h)(0x6A2F9633)
+I (..\mc_kit\param\MC_DriveParameter_bldc.h)(0x6A2F9E90)
+I (..\mc_kit\param\MC_bldc_tyep_config.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PowerStageParameter.h)(0x6A2F7A68)
+I (..\mc_kit\param\MC_ControlStageParameter.h)(0x6A0D6EE9)
+F (..\mc_kit\src\MC_BLDC_TIM.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\mc_bldc_tim.o --omf_browse .\objects\mc_bldc_tim.crf --depend .\objects\mc_bldc_tim.d)
+I (..\mc_kit\inc\MC_drive_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\MC_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PowerStageParameter.h)(0x6A2F7A68)
+I (..\mc_kit\param\MC_ControlStageParameter.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PlatformParameter_bldc.h)(0x6A2F97CC)
+I (..\mc_kit\inc\MC_Faults.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\vtimer.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_timers_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_motor_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_MotorParameter_bldc.h)(0x6A2F9633)
+I (..\mc_kit\param\MC_DriveParameter_bldc.h)(0x6A2F9E90)
+I (..\mc_kit\param\MC_bldc_tyep_config.h)(0x6A0D6EE9)
+F (..\mc_kit\src\MC_pid_regulators.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\mc_pid_regulators.o --omf_browse .\objects\mc_pid_regulators.crf --depend .\objects\mc_pid_regulators.d)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+F (..\mc_kit\src\MC_StateMachine.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\mc_statemachine.o --omf_browse .\objects\mc_statemachine.crf --depend .\objects\mc_statemachine.d)
+I (..\mc_kit\inc\MC_RunStateMachine.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_drive_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_type.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+I (..\mc_kit\inc\MC_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_pid.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PowerStageParameter.h)(0x6A2F7A68)
+I (..\mc_kit\param\MC_ControlStageParameter.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_motor_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\vtimer.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_timers_type_bldc.h)(0x6A0D6EE9)
+I (..\mc_kit\inc\MC_Faults.h)(0x6A0D6EE9)
+I (..\mc_kit\param\MC_PlatformParameter_bldc.h)(0x6A2F97CC)
+F (..\mc_kit\src\vtimer.c)(0x6A0D6EE9)(--c99 --gnu -c --cpu Cortex-M0+ -g -O0 --apcs=interwork --split_sections -I ..\code -I ..\..\..\CMSIS\Include -I ..\..\..\Device\CMS32X506\Include -I ..\..\..\Driver\inc -I ..\mc_kit\inc -I ..\mc_kit\param-I.\RTE\_CMS32M6510-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include-D__UVISION_VERSION="526" -D_RTE_-o .\objects\vtimer.o --omf_browse .\objects\vtimer.crf --depend .\objects\vtimer.d)
+I (..\mc_kit\inc\vtimer.h)(0x6A0D6EE9)
+I (..\code\app_define.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\common.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\CMS32M6510.h)(0x6502BB92)
+I (..\..\..\CMSIS\Include\core_cm0plus.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_version.h)(0x5B1F3E94)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5B5843C6)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include\cmsis_armcc.h)(0x5B617084)
+I (C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include\system_CMS32M6510.h)(0x64C2437A)
+I (..\..\..\Driver\inc\cgc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\gpio.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\ssp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\acmp.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\pga.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adc.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\epwm.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\adcldo.h)(0x6A0D6EE9)
+I (..\..\..\Driver\inc\flash.h)(0x6A0D6EE9)
+I (C:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)

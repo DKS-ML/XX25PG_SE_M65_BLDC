@@ -175,7 +175,7 @@ void ACMP_ACMP0_Config(void)
 	/*
 	(6)开启滤波输出
 	*/
-	ACMP_Filter_Config( ACMP0,ENABLE,ACMP_NFCLK_257_TSYS); /* >=2us 正常, <1us 异常*/
+	ACMP_Filter_Config( ACMP0,ENABLE,ACMP_NFCLK_129_TSYS); /* >=2us 正常, <1us 异常*/
 	/*
 	(7)正相输出
 	*/
@@ -200,7 +200,7 @@ void ACMP_ACMP0_Config(void)
 	(11)设置迟滞
 	*/
 	//ACMP_DisableHYS(ACMP0);
-	ACMP_EnableHYS( ACMP0 ,ACMP_HYS_BOUTH, ACMP_HYS_S_10);
+	ACMP_EnableHYS( ACMP0 ,ACMP_HYS_BOUTH, ACMP_HYS_S_20);
 	/*
 	(12)开启ACMP0
 	*/
@@ -524,17 +524,18 @@ void GetUserAsyncAdc(void)//10ms
 	
 	if(Acce_Attr.SpeedStartStop < (UserSetSpeed>>2))
   {
-    Acce_Attr.SpeedStartStop += (UserSetSpeed>>7);
+//    Acce_Attr.SpeedStartStop += (UserSetSpeed>>10);
+		 Acce_Attr.SpeedStartStop += 1;
   } else if(Acce_Attr.SpeedStartStop < UserSetSpeed)
   {
-    Acce_Attr.SpeedStartStop += (UserSetSpeed>>4);
+    Acce_Attr.SpeedStartStop += (UserSetSpeed>>9);
   } else
   {
     if(UserSetSpeed == 0)
 		{
 			if(Acce_Attr.SpeedStartStop > MIN_SPEED_RPM)
 			{
-				Acce_Attr.SpeedStartStop -= (Acce_Attr.SpeedStartStop>>1);
+				Acce_Attr.SpeedStartStop -= (Acce_Attr.SpeedStartStop>>5);
 			} else
 			{
 				Acce_Attr.SpeedStartStop = 0;

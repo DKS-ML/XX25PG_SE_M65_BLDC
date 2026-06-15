@@ -1,0 +1,101 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.26.2.0
+Copyright (C) 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 fz, 1, LIC=Z3C6R-KVICI-VJ96J-UNGWD-Q06QG-VPN7L
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.26.2.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.26.2.0
+Dialog DLL:      DARMCM1.DLL V1.19.1.0
+Target DLL:      Segger\JL2CM3.dll V2.99.31.0
+Dialog DLL:      TARMCM1.DLL V1.14.0.0
+ 
+<h2>Project:</h2>
+C:\Users\fz\Desktop\AP25PG1\Examples\Demo\MDK\Blinky.uvprojx
+Project File Date:  05/20/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'CMS32M6510'
+compiling MC_BLDC_TIM.c...
+compiling MC_BLDC_Motor.c...
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_KP" in macro "_PID_VAR_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_KI" in macro "_PID_VAR_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_KD" in macro "_PID_VAR_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_PID_TYPE" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_KP_DIVISOR" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_KI_DIVISOR" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_KD_DIVISOR" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_OUT_MIN" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_OUT_MAX" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_INTERM_MIN" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #2795-D: concatenation with "SPEED_INTERM_MAX" in macro "_PID_CONST_INSTANCE"  does not create a valid token
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c(64): warning:  #144-D: a value of type "s16 (*)(s16, s16, PPID_Struct_t)" cannot be used to initialize an entity of type "s16 (*)(s16, s16, void *)"
+  _BLDC_INSTANCE
+..\mc_kit\src\MC_BLDC_Motor.c: 12 warnings, 0 errors
+compiling MC_BLDC_ADC.c...
+..\mc_kit\src\MC_BLDC_ADC.c(15): warning:  #3170-D: use of a const variable in a constant expression is nonstandard in C
+  static const u16 hMaxDutyCnt = hArrPwmVal - (((u32)MC_FREQ_MHZ * MINIMUM_OFF_TIME)/1000);
+..\mc_kit\src\MC_BLDC_ADC.c(381): warning:  #1295-D: Deprecated declaration MT_StateIsIdle - give arg types
+  u8 MT_StateIsIdle();
+..\mc_kit\src\MC_BLDC_ADC.c(411): warning:  #550-D: variable "hSyncUserAdc"  was set but never used
+    u16 hSyncUserAdc;
+..\mc_kit\src\MC_BLDC_ADC.c(504): warning:  #550-D: variable "hAsyncUserAdc"  was set but never used
+    u16 hAsyncUserAdc;
+..\mc_kit\src\MC_BLDC_ADC.c(15): warning:  #177-D: variable "hMaxDutyCnt"  was declared but never referenced
+  static const u16 hMaxDutyCnt = hArrPwmVal - (((u32)MC_FREQ_MHZ * MINIMUM_OFF_TIME)/1000);
+..\mc_kit\src\MC_BLDC_ADC.c: 5 warnings, 0 errors
+compiling MC_BLDC_drive.c...
+..\mc_kit\src\MC_BLDC_drive.c(25): warning:  #3170-D: use of a const variable in a constant expression is nonstandard in C
+  static const u16 hMaxDutyCnt = hArrPwmVal - (((u32)MC_FREQ_MHZ * MINIMUM_OFF_TIME)/1000);
+..\mc_kit\src\MC_BLDC_drive.c: 1 warning, 0 errors
+linking...
+Program Size: Code=10632 RO-data=560 RW-data=408 ZI-data=2664  
+".\Objects\Blinky.axf" - 0 Error(s), 18 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.4.0.pack
+                ARM.CMSIS.5.4.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.1.2
+
+Package Vendor: Cmsemicon
+                http://www.mcu.com.cn/pack/Cmsemicon.CMS32M65xx.0.6.1.pack
+                Cmsemicon.CMS32M65xx.0.6.1
+                Cmsemicon CMS32M65xx Device Family Pack
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_CMS32M6510
+  C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include
+  C:\Keil_v5\ARM\PACK\Cmsemicon\CMS32M65xx\0.6.1\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.1.2
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

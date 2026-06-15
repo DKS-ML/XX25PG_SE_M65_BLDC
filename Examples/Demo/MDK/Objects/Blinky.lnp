@@ -1,0 +1,28 @@
+--cpu Cortex-M0+
+".\objects\main.o"
+".\objects\demo_systick.o"
+".\objects\hal.o"
+".\objects\timing_delay.o"
+".\objects\ual.o"
+".\objects\gpio.o"
+".\objects\epwm.o"
+".\objects\acmp.o"
+".\objects\adc.o"
+".\objects\pga.o"
+".\objects\ssp.o"
+".\objects\cgc.o"
+".\objects\adcldo.o"
+".\objects\flash.o"
+".\objects\system_cms32m6510.o"
+".\objects\startup_cms32m6510.o"
+".\objects\mc_bldc_adc.o"
+".\objects\mc_bldc_drive.o"
+".\objects\mc_bldc_motor.o"
+".\objects\mc_bldc_tim.o"
+".\objects\mc_pid_regulators.o"
+".\objects\mc_statemachine.o"
+".\objects\vtimer.o"
+--strict --scatter ".\Objects\Blinky.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\Blinky.map" -o .\Objects\Blinky.axf
